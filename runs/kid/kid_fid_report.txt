@@ -1,0 +1,65 @@
+KID (primary) / FID (secondary): real faces of each arm vs real phone references.
+Rule fixed in advance: an arm is phone-like only if its KID to the phone refs is LOWER than clean's.
+Arm C = FastCUT epoch 2, which failed the visual and Level-2 criteria; shown for completeness.
+FID uses n < 2048 samples (rank-deficient covariance): biased, secondary only. Values are not comparable with published numbers; only differences between arms matter.
+Framing confound: MSU crops are tighter than FF++ crops, so every FF++ arm is expected to be far from MSU; read the DIFFERENCES from clean, and compare with the phone-vs-phone scale.
+arms: clean + ['A', 'B', 'C']; sets: FF++ test reals n=1120, Celeb-DF test reals n=2000; refs: MSU android test n=1595, OULU n=343
+images needed: 14418; cached: 0; to compute: 14418
+Inception weights: inception_v3.tf_in1k
+  features 32/14418
+  features 672/14418
+  features 1312/14418
+  features 1952/14418
+  features 2592/14418
+  features 3232/14418
+  features 3872/14418
+  features 4512/14418
+  features 5152/14418
+  features 5792/14418
+  features 6432/14418
+  features 7072/14418
+  features 7712/14418
+  features 8352/14418
+  features 8992/14418
+  features 9632/14418
+  features 10272/14418
+  features 10912/14418
+  features 11552/14418
+  features 12192/14418
+  features 12832/14418
+  features 13472/14418
+  features 14112/14418
+
+--- FF++ test reals  vs  MSU android test  (n_real=1120, n_phone=1595, subset size 500, 100 paired subsets) ---
+arm      KID x1000 (mean +- sd over subsets)      diff vs clean x1000 (paired)     closer than clean
+clean       99.51 +-  1.90                          -                                -   FID 139.3
+A          142.82 +-  1.98                          +43.31 +- 1.50                   0/100   FID 161.3
+B          135.09 +-  1.86                          +35.58 +- 1.71                   0/100   FID 160.1
+C          143.69 +-  1.94                          +44.17 +- 1.51                   0/100   FID 167.9
+
+--- FF++ test reals  vs  OULU  (n_real=1120, n_phone=343, subset size 343, 100 paired subsets) ---
+arm      KID x1000 (mean +- sd over subsets)      diff vs clean x1000 (paired)     closer than clean
+clean      104.68 +-  2.40                          -                                -   FID 155.3
+A          164.44 +-  2.33                          +59.76 +- 1.84                   0/100   FID 190.9
+B          154.72 +-  2.54                          +50.04 +- 2.29                   0/100   FID 187.4
+C          172.60 +-  2.43                          +67.93 +- 2.15                   0/100   FID 199.4
+
+--- Celeb-DF test reals  vs  MSU android test  (n_real=2000, n_phone=1595, subset size 500, 100 paired subsets) ---
+arm      KID x1000 (mean +- sd over subsets)      diff vs clean x1000 (paired)     closer than clean
+clean      111.22 +-  1.90                          -                                -   FID 143.2
+A          167.25 +-  2.73                          +56.03 +- 1.67                   0/100   FID 170.7
+B          154.41 +-  2.68                          +43.19 +- 1.84                   0/100   FID 167.9
+C          150.87 +-  2.27                          +39.65 +- 1.57                   0/100   FID 165.5
+
+--- Celeb-DF test reals  vs  OULU  (n_real=2000, n_phone=343, subset size 343, 100 paired subsets) ---
+arm      KID x1000 (mean +- sd over subsets)      diff vs clean x1000 (paired)     closer than clean
+clean      114.07 +-  2.23                          -                                -   FID 151.5
+A          189.19 +-  2.88                          +75.12 +- 2.11                   0/100   FID 196.1
+B          176.38 +-  2.92                          +62.31 +- 2.51                   0/100   FID 192.7
+C          174.82 +-  1.96                          +60.75 +- 1.93                   0/100   FID 190.9
+
+--- scale: KID between the two phone sets, MSU android test vs OULU (subset size 343) ---
+KID x1000 = 98.97 +- 1.61
+FID = 141.2
+
+saved runs\kid\kid_fid_report.txt, kid_summary.csv, kid_subsets.csv, fid.csv

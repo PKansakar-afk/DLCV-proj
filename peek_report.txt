@@ -1,0 +1,74 @@
+=== Environment ===
+Python 3.12.10  (C:\learning-to-degrade\.venv\Scripts\python.exe)
+Pillow 13.0.0
+torch 2.14.1+cu126  CUDA available: True  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+cv2: ok
+timm: ok
+facenet_pytorch: ok
+torchmetrics: ok
+
+======================================================================
+FF++  C:\Users\prasi\Downloads\DLCV all datasets\FF\FaceForensics.zip
+real videos: 999  (ids 000..999); frames per video: min 28, median 32, max 32
+fake/Deepfakes: 999 videos; frames per video: min 2, median 32, max 32
+fake/Face2Face: 999 videos; frames per video: min 28, median 32, max 32
+fake/FaceShifter: 999 videos; frames per video: min 19, median 32, max 32
+fake/FaceSwap: 1000 videos; frames per video: min 12, median 32, max 32
+fake/NeuralTextures: 999 videos; frames per video: min 17, median 32, max 32
+all methods have the same video pairs: False
+pair names: 999; reverse pair also present for 998; ids in pairs all in real/: False
+  (If both x_y and y_x exist, split by PAIR so an identity never lands in two splits.)
+Image sizes:
+  [real] image sizes in 20 samples: 256x256 (x20); modes {'RGB': 20}; avg file 75 KB
+  [fake/Deepfakes] image sizes in 12 samples: 256x256 (x12); modes {'RGB': 12}; avg file 68 KB
+  [fake/Face2Face] image sizes in 12 samples: 256x256 (x12); modes {'RGB': 12}; avg file 72 KB
+  [fake/FaceShifter] image sizes in 12 samples: 256x256 (x12); modes {'RGB': 12}; avg file 72 KB
+  [fake/FaceSwap] image sizes in 12 samples: 256x256 (x12); modes {'RGB': 12}; avg file 73 KB
+  [fake/NeuralTextures] image sizes in 12 samples: 256x256 (x12); modes {'RGB': 12}; avg file 73 KB
+  saved peek_sheet_1.png (988x1096)
+======================================================================
+MSU-MFSD  C:\Users\prasi\Downloads\DLCV all datasets\MSU\MSUMSFD.zip
+Genuine (real) frames by split and device:
+  train android  clients: 15  frames:  4,499   ids: 002, 003, 005, 006, 007, 008, 009, 011, 012, 021, 022, 034, 053, 054, 055
+  train laptop   clients: 15  frames:  4,066   ids: 002, 003, 005, 006, 007, 008, 009, 011, 012, 021, 022, 034, 053, 054, 055
+  test  android  clients: 20  frames:  6,003   ids: 001, 013, 014, 023, 024, 026, 028, 029, 030, 032, 033, 035, 036, 037, 039, 042, 048, 049, 050, 051
+  test  laptop   clients: 20  frames:  5,175   ids: 001, 013, 014, 023, 024, 026, 028, 029, 030, 032, 033, 035, 036, 037, 039, 042, 048, 049, 050, 051
+Image sizes:
+  [real train android] image sizes in 20 samples: 246x303 (x1), 237x295 (x1), 197x244 (x1); modes {'RGB': 20}; avg file 73 KB
+  [real test android] image sizes in 20 samples: 194x235 (x2), 188x235 (x1), 236x284 (x1); modes {'RGB': 20}; avg file 72 KB
+  [real test laptop] image sizes in 20 samples: 159x198 (x3), 171x208 (x1), 146x180 (x1); modes {'RGB': 20}; avg file 49 KB
+  [attack (any)] image sizes in 6 samples: 253x308 (x1), 273x331 (x1), 222x273 (x1); modes {'RGB': 6}; avg file 90 KB
+======================================================================
+OULU-NPU  C:\Users\prasi\Downloads\DLCV all datasets\OULU\OULU-NPU.zip
+true: 343 images, false: 1358 images
+true: users 20 (ids 36..55); phones [1, 2, 3, 4, 5, 6]; sessions [1, 2, 3]; file-id values [1]; last-field values [1]
+true: images per (phone, session):
+   phone 1: S1=18, S2=18, S3=20
+   phone 2: S1=19, S2=18, S3=20
+   phone 3: S1=19, S2=17, S3=19
+   phone 4: S1=18, S2=19, S3=20
+   phone 5: S1=20, S2=18, S3=20
+   phone 6: S1=20, S2=20, S3=20
+true: images per user (stats): min 14, median 17, max 18
+Image sizes:
+  [true] image sizes in 20 samples: 1080x1920 (x20); modes {'RGB': 20}; avg file 294 KB
+  [false] image sizes in 6 samples: 1080x1920 (x6); modes {'RGB': 6}; avg file 293 KB
+======================================================================
+Celeb-DF  C:\Users\prasi\Downloads\DLCV all datasets\Celeb\Celeb.zip
+  Test  fake :  5,067 images, 3427 videos, images/video min 1, median 1, max 6
+  Test  real :  5,036 images,  886 videos, images/video min 1, median 6, max 15
+  Train fake : 40,536 images, 5639 videos, images/video min 2, median 7, max 12
+  Train real : 40,288 images,  888 videos, images/video min 18, median 46, max 87
+  Val   fake :  5,068 images, 3460 videos, images/video min 1, median 1, max 5
+  Val   real :  5,036 images,  886 videos, images/video min 1, median 5.5, max 18
+Video ids shared between splits (0 means video-disjoint):
+  real: Train & Val: 885
+  real: Train & Test: 886
+  real: Val & Test: 883
+  fake: Train & Val: 3460
+  fake: Train & Test: 3427
+  fake: Val & Test: 2034
+Image sizes:
+  [Test real] image sizes in 20 samples: 256x256 (x20); modes {'RGB': 20}; avg file 15 KB
+  [Test fake] image sizes in 20 samples: 256x256 (x20); modes {'RGB': 20}; avg file 16 KB
+  saved peek_sheet_2.png (988x1460)

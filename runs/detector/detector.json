@@ -1,0 +1,24 @@
+{
+ "threshold": 2.1171875,
+ "val_auc": 0.975941087372449,
+ "best_epoch": 6,
+ "input_size": 256,
+ "seed": 0,
+ "arch": "legacy_xception",
+ "mean": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "std": [
+  0.5,
+  0.5,
+  0.5
+ ],
+ "train_methods": [
+  "Deepfakes",
+  "Face2Face",
+  "FaceSwap",
+  "NeuralTextures"
+ ]
+}

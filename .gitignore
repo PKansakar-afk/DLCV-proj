@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------
+# Learning to Degrade: files that should NOT go into git
+# ---------------------------------------------------------------
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python caches and tool caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datasets and generated image sets (about 3 GB; they live in C:\dlcv_data, but never commit them if copied here)
+dlcv_data/
+data/
+crops/
+degraded/
+backup_C_*/
+cut/
+cut_results/
+cut_val/
+cut_val_results/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# FastCUT repository and its checkpoints (clone it separately from the CUT project)
+cut_repo/
+checkpoints/
+
+# Model weights and big caches (best.pt is about 80 MB: share it as a release asset if you want, not in git)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+*.npy
+
+# Gradio
+.gradio/
+flagged/
+
+# LaTeX build files (if the report source is kept in the repo)
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Secrets and local settings
+.env
+*.key
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

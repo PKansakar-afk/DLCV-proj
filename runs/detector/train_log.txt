@@ -1,0 +1,35 @@
+device: cuda (NVIDIA GeForce RTX 3050 Laptop GPU)
+train: 11,489 frames (5,745 fake)   val: 2,240 frames (1,120 fake)
+epoch 1: train loss 0.5110  val AUC 0.9494  (55 img/s train)
+epoch 2: train loss 0.2441  val AUC 0.9607  (64 img/s train)
+epoch 3: train loss 0.1415  val AUC 0.9671  (65 img/s train)
+epoch 4: train loss 0.0683  val AUC 0.9753  (65 img/s train)
+epoch 5: train loss 0.0344  val AUC 0.9756  (65 img/s train)
+epoch 6: train loss 0.0228  val AUC 0.9759  (65 img/s train)
+
+best val AUC 0.9759 at epoch 6
+
+=== FF++ (seen methods) ===
+ val: frame AUC 0.9759 EER 0.080 acc 0.922 | video AUC 0.9926 EER 0.047  (2,240 frames, 700 videos)
+test: frame AUC 0.9770 EER 0.080 acc 0.923 | video AUC 0.9936 EER 0.034  (2,240 frames, 700 videos)
+
+per-method AUC on FF++ test (frame level, method vs the test reals):
+  Deepfakes        0.9865
+  Face2Face        0.9864
+  FaceSwap         0.9765
+  NeuralTextures   0.9586
+  FaceShifter      0.6862   <- UNSEEN manipulation method
+
+=== Celeb-DF test (unseen dataset) ===
+frame AUC 0.7813 EER 0.292 acc 0.693 | video AUC 0.8131 EER 0.266
+threshold (frozen, from clean FF++ val): 2.1172
+
+=== False-alarm rate on REAL faces at that threshold (share called fake) ===
+  FF++ test real (clean baseline)    FAR 0.043   mean logit -5.80   (n=1,120)
+  Celeb-DF test real                 FAR 0.161   mean logit -2.05   (n=5,023)
+  MSU android, test                  FAR 0.000   mean logit -12.55   (n=1,595)
+  MSU android, train                 FAR 0.000   mean logit -11.88   (n=784)
+  OULU phones                        FAR 0.000   mean logit -7.90   (n=343)
+
+saved: runs\detector\best.pt, detector.json, logits_clean.csv, runs\detector\train_log.txt
+From now on the detector is FROZEN: no further training, no re-picking the threshold.

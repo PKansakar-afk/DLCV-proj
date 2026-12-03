@@ -1,0 +1,107 @@
+frozen threshold = 2.1172; bootstrap = 1000 replicates resampling videos (dataset/method/video_id), seed 0; resamples shared across arms
+
+====================================================================================================
+(a) Estimates with 95% bootstrap CI (resampling videos)
+====================================================================================================
+
+--- FF++ (seen methods): 2240 frames, 700 videos ---
+                                      clean                     A                     B                     C
+AUC                    0.977 [0.968, 0.984]  0.707 [0.669, 0.741]  0.564 [0.534, 0.591]  0.773 [0.733, 0.806]
+recall @ frozen thr    0.888 [0.869, 0.911]  0.126 [0.105, 0.150]  0.125 [0.105, 0.145]  0.870 [0.847, 0.893]
+FAR @ frozen thr       0.043 [0.028, 0.061]  0.025 [0.012, 0.041]  0.079 [0.062, 0.099]  0.507 [0.448, 0.572]
+accuracy @ frozen thr  0.923 [0.909, 0.935]  0.550 [0.509, 0.591]  0.523 [0.483, 0.561]  0.681 [0.646, 0.718]
+TPR @ 5% FAR           0.893 [0.858, 0.920]  0.204 [0.135, 0.272]  0.095 [0.072, 0.121]  0.217 [0.159, 0.310]
+threshold for 5% FAR      1.88 [0.89, 2.58]     1.11 [0.38, 1.91]     2.90 [2.46, 3.35]     8.63 [7.82, 9.18]
+
+--- FaceShifter (unseen): 1400 frames, 280 videos ---
+                    clean                     A                     B                     C
+AUC  0.686 [0.639, 0.734]  0.656 [0.601, 0.706]  0.532 [0.491, 0.575]  0.529 [0.470, 0.585]
+
+--- Celeb-DF: 4000 frames, 2536 videos ---
+                                      clean                     A                     B                     C
+AUC                    0.783 [0.764, 0.801]  0.599 [0.577, 0.619]  0.510 [0.490, 0.529]  0.707 [0.685, 0.729]
+recall @ frozen thr    0.538 [0.514, 0.561]  0.070 [0.059, 0.083]  0.063 [0.053, 0.075]  0.696 [0.674, 0.717]
+FAR @ frozen thr       0.149 [0.130, 0.170]  0.041 [0.031, 0.050]  0.052 [0.043, 0.063]  0.393 [0.363, 0.424]
+accuracy @ frozen thr  0.695 [0.677, 0.711]  0.515 [0.493, 0.537]  0.505 [0.483, 0.526]  0.652 [0.632, 0.670]
+TPR @ 5% FAR           0.294 [0.242, 0.337]  0.090 [0.064, 0.115]  0.061 [0.046, 0.075]  0.199 [0.167, 0.231]
+threshold for 5% FAR      4.74 [4.33, 5.13]     1.83 [1.63, 2.12]     2.16 [2.01, 2.47]     6.85 [6.44, 7.15]
+
+====================================================================================================
+Difference vs clean, same resamples. '*' = 95% CI excludes 0
+====================================================================================================
+
+--- FF++ (seen methods) ---
+                                               A                          B                          C
+AUC                    -0.270 [-0.305, -0.236] *  -0.413 [-0.442, -0.387] *  -0.204 [-0.241, -0.172] *
+recall @ frozen thr    -0.762 [-0.791, -0.734] *  -0.763 [-0.793, -0.737] *    -0.019 [-0.047, +0.011]
+FAR @ frozen thr         -0.018 [-0.038, +0.001]  +0.036 [+0.016, +0.056] *  +0.464 [+0.407, +0.525] *
+accuracy @ frozen thr  -0.372 [-0.412, -0.333] *  -0.400 [-0.439, -0.362] *  -0.242 [-0.279, -0.204] *
+TPR @ 5% FAR           -0.688 [-0.761, -0.622] *  -0.798 [-0.834, -0.760] *  -0.676 [-0.743, -0.578] *
+threshold for 5% FAR        -0.77 [-1.67, +0.40]     +1.02 [+0.20, +2.00] *     +6.75 [+5.64, +7.82] *
+
+--- FaceShifter (unseen) ---
+                           A                          B                          C
+AUC  -0.030 [-0.085, +0.022]  -0.154 [-0.208, -0.096] *  -0.157 [-0.215, -0.102] *
+
+--- Celeb-DF ---
+                                               A                          B                          C
+AUC                    -0.184 [-0.207, -0.160] *  -0.273 [-0.297, -0.247] *  -0.076 [-0.096, -0.056] *
+recall @ frozen thr    -0.468 [-0.493, -0.442] *  -0.475 [-0.499, -0.451] *  +0.157 [+0.133, +0.183] *
+FAR @ frozen thr       -0.108 [-0.130, -0.088] *  -0.097 [-0.119, -0.075] *  +0.244 [+0.212, +0.278] *
+accuracy @ frozen thr  -0.180 [-0.200, -0.158] *  -0.190 [-0.211, -0.169] *  -0.043 [-0.065, -0.022] *
+TPR @ 5% FAR           -0.204 [-0.253, -0.146] *  -0.233 [-0.277, -0.181] *  -0.095 [-0.143, -0.043] *
+threshold for 5% FAR      -2.92 [-3.35, -2.39] *     -2.59 [-2.99, -2.12] *     +2.11 [+1.58, +2.53] *
+
+====================================================================================================
+(c) Calibration vs ranking: recall at the FROZEN threshold vs recall after re-calibrating the threshold to 5% FAR on the arm's own real faces
+====================================================================================================
+
+--- FF++ (seen methods) (frozen threshold 2.12) ---
+arm                                clean      A      B      C
+AUC (ranking only)                 0.977  0.707  0.564  0.773
+FAR @ frozen thr                   0.043  0.025  0.079  0.507
+recall @ frozen thr                0.888  0.126  0.125  0.870
+threshold for 5% FAR               1.881  1.107  2.902  8.627
+recall @ 5% FAR (re-calibrated)    0.893  0.204  0.095  0.217
+recall regained by re-calibrating  0.004  0.079 -0.030 -0.653
+
+--- Celeb-DF (frozen threshold 2.12) ---
+arm                                clean      A      B      C
+AUC (ranking only)                 0.783  0.599  0.510  0.707
+FAR @ frozen thr                   0.149  0.040  0.052  0.392
+recall @ frozen thr                0.538  0.070  0.063  0.696
+threshold for 5% FAR               4.742  1.826  2.156  6.849
+recall @ 5% FAR (re-calibrated)    0.294  0.090  0.061  0.199
+recall regained by re-calibrating -0.244  0.020 -0.002 -0.497
+
+Reading guide: if 'recall @ frozen thr' is low but 'recall @ 5% FAR (re-calibrated)' is high, the loss is mostly calibration (the frozen threshold no longer fits). If both are low, the ranking itself is damaged. 'recall @ frozen thr' is only comparable across arms when 'FAR @ frozen thr' is similar (an arm whose reals are pushed up can keep its recall only by flagging many reals; compare at equal FAR instead). The re-calibrated threshold uses only each arm's own real faces (no fakes), but it is computed on the test reals, so treat it as a descriptive diagnostic, not as a deployable result.
+
+====================================================================================================
+(b) McNemar exact test, clean vs variant, paired frames at the frozen threshold
+    'clean right -> variant wrong' = b, 'clean wrong -> variant right' = c; p from a two-sided exact binomial on b vs c
+====================================================================================================
+                         set arm    n  clean_right_variant_wrong  clean_wrong_variant_right p_value
+         FF++ fakes (recall)   A 1120                        854                          0   <1e-4
+         FF++ fakes (recall)   B 1120                        859                          4   <1e-4
+         FF++ fakes (recall)   C 1120                        106                         85  0.1477
+    FF++ reals (not flagged)   A 1120                         23                         43  0.0187
+    FF++ reals (not flagged)   B 1120                         84                         44  0.0005
+    FF++ reals (not flagged)   C 1120                        524                          4   <1e-4
+         FF++ all (accuracy)   A 2240                        877                         43   <1e-4
+         FF++ all (accuracy)   B 2240                        943                         48   <1e-4
+         FF++ all (accuracy)   C 2240                        630                         89   <1e-4
+     Celeb-DF fakes (recall)   A 2000                        975                         39   <1e-4
+     Celeb-DF fakes (recall)   B 2000                        992                         41   <1e-4
+     Celeb-DF fakes (recall)   C 2000                        148                        463   <1e-4
+Celeb-DF reals (not flagged)   A 2000                         56                        273   <1e-4
+Celeb-DF reals (not flagged)   B 2000                         83                        276   <1e-4
+Celeb-DF reals (not flagged)   C 2000                        574                         87   <1e-4
+     Celeb-DF all (accuracy)   A 4000                       1031                        312   <1e-4
+     Celeb-DF all (accuracy)   B 4000                       1075                        317   <1e-4
+     Celeb-DF all (accuracy)   C 4000                        722                        550   <1e-4
+
+Caution: frames of one video are correlated, so these p-values are too optimistic. Rely on the video-level bootstrap CIs in (a) for inference; McNemar is reported because it was in the plan.
+
+Notes: single run, single seed. Arm C = FastCUT epoch 2, which failed the visual and Level-2 go/no-go (skin-tone drift); report it as a negative result, not as a phone-capture model. Bootstrap resamples videos within each subset (a real FF++ video and the fakes made from it are not resampled together); the Celeb-DF subset is the fixed 4,000-frame sample.
+
+saved runs\degraded_eval\stats_report.txt, stats_ci.csv, stats_diff_vs_clean.csv, stats_mcnemar.csv

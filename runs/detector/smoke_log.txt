@@ -1,0 +1,30 @@
+device: cuda (NVIDIA GeForce RTX 3050 Laptop GPU)
+train: 400 frames (206 fake)   val: 60 frames (31 fake)
+epoch 1: train loss 0.6890  val AUC 0.6618  (14 img/s train)
+
+best val AUC 0.6618 at epoch 1
+
+=== FF++ (seen methods) ===
+ val: frame AUC 0.6618 EER 0.318 acc 0.683 | video AUC 0.6806 EER 0.317  (60 frames, 54 videos)
+test: frame AUC 0.5808 EER 0.481 acc 0.607 | video AUC 0.5722 EER 0.496  (56 frames, 54 videos)
+
+per-method AUC on FF++ test (frame level, method vs the test reals):
+  Deepfakes        0.6319
+  Face2Face        0.4359
+  FaceSwap         0.5769
+  NeuralTextures   0.6250
+  FaceShifter      0.5769   <- UNSEEN manipulation method
+
+=== Celeb-DF test (unseen dataset) ===
+frame AUC 0.4894 EER 0.550 acc 0.467 | video AUC 0.4943 EER 0.543
+threshold (frozen, from clean FF++ val): 0.0361
+
+=== False-alarm rate on REAL faces at that threshold (share called fake) ===
+  FF++ test real (clean baseline)    FAR 0.538   mean logit +0.08   (n=26)
+  Celeb-DF test real                 FAR 0.613   mean logit +0.08   (n=31)
+  MSU android, test                  FAR 0.417   mean logit +0.02   (n=60)
+  MSU android, train                 FAR 0.250   mean logit -0.03   (n=60)
+  OULU phones                        FAR 0.417   mean logit +0.02   (n=60)
+
+saved: runs\detector\best.pt, detector.json, logits_clean.csv, runs\detector\smoke_log.txt
+From now on the detector is FROZEN: no further training, no re-picking the threshold.

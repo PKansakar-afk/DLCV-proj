@@ -1,0 +1,1601 @@
+real_set,phone_ref,arm,subset,kid
+FF++ test reals,MSU android test,clean,0,0.1025471564786522
+FF++ test reals,MSU android test,clean,1,0.09712869917191558
+FF++ test reals,MSU android test,clean,2,0.09769846134781224
+FF++ test reals,MSU android test,clean,3,0.09962229396350164
+FF++ test reals,MSU android test,clean,4,0.09875596915825735
+FF++ test reals,MSU android test,clean,5,0.09809755669940268
+FF++ test reals,MSU android test,clean,6,0.09893376343309424
+FF++ test reals,MSU android test,clean,7,0.10083918187242613
+FF++ test reals,MSU android test,clean,8,0.09806654134307502
+FF++ test reals,MSU android test,clean,9,0.09967847253365791
+FF++ test reals,MSU android test,clean,10,0.0972661458921249
+FF++ test reals,MSU android test,clean,11,0.09998751214537416
+FF++ test reals,MSU android test,clean,12,0.09847482462950152
+FF++ test reals,MSU android test,clean,13,0.10081324919283441
+FF++ test reals,MSU android test,clean,14,0.09906897293387651
+FF++ test reals,MSU android test,clean,15,0.09974620368850129
+FF++ test reals,MSU android test,clean,16,0.09730044949125372
+FF++ test reals,MSU android test,clean,17,0.09951418017481473
+FF++ test reals,MSU android test,clean,18,0.10247826559611273
+FF++ test reals,MSU android test,clean,19,0.10225959066499479
+FF++ test reals,MSU android test,clean,20,0.09932041099621003
+FF++ test reals,MSU android test,clean,21,0.0984911430430655
+FF++ test reals,MSU android test,clean,22,0.09772017205481687
+FF++ test reals,MSU android test,clean,23,0.09748172137879507
+FF++ test reals,MSU android test,clean,24,0.09889624909123729
+FF++ test reals,MSU android test,clean,25,0.10312446098313144
+FF++ test reals,MSU android test,clean,26,0.10016703338420152
+FF++ test reals,MSU android test,clean,27,0.1028488795256215
+FF++ test reals,MSU android test,clean,28,0.10135269076413689
+FF++ test reals,MSU android test,clean,29,0.09904646120237626
+FF++ test reals,MSU android test,clean,30,0.10079719249143615
+FF++ test reals,MSU android test,clean,31,0.09670896266991225
+FF++ test reals,MSU android test,clean,32,0.09873570929973807
+FF++ test reals,MSU android test,clean,33,0.09617540449704443
+FF++ test reals,MSU android test,clean,34,0.09949904351244498
+FF++ test reals,MSU android test,clean,35,0.10029403562628092
+FF++ test reals,MSU android test,clean,36,0.09889341370015803
+FF++ test reals,MSU android test,clean,37,0.10042563603226329
+FF++ test reals,MSU android test,clean,38,0.1019934383853931
+FF++ test reals,MSU android test,clean,39,0.09676879848387543
+FF++ test reals,MSU android test,clean,40,0.100013432603415
+FF++ test reals,MSU android test,clean,41,0.0985811704779449
+FF++ test reals,MSU android test,clean,42,0.10000533471155171
+FF++ test reals,MSU android test,clean,43,0.09827212896862214
+FF++ test reals,MSU android test,clean,44,0.09969323752068515
+FF++ test reals,MSU android test,clean,45,0.10023486799056602
+FF++ test reals,MSU android test,clean,46,0.10001490601475593
+FF++ test reals,MSU android test,clean,47,0.10193174968206042
+FF++ test reals,MSU android test,clean,48,0.10094956098571295
+FF++ test reals,MSU android test,clean,49,0.09664580699250447
+FF++ test reals,MSU android test,clean,50,0.10131107131379258
+FF++ test reals,MSU android test,clean,51,0.09896327902922808
+FF++ test reals,MSU android test,clean,52,0.10144470758085822
+FF++ test reals,MSU android test,clean,53,0.09843868385930454
+FF++ test reals,MSU android test,clean,54,0.09765244719040433
+FF++ test reals,MSU android test,clean,55,0.09769307595549259
+FF++ test reals,MSU android test,clean,56,0.10378960361183154
+FF++ test reals,MSU android test,clean,57,0.10417403486598387
+FF++ test reals,MSU android test,clean,58,0.10312238405371854
+FF++ test reals,MSU android test,clean,59,0.09912603297463729
+FF++ test reals,MSU android test,clean,60,0.10063540283860606
+FF++ test reals,MSU android test,clean,61,0.10038660936146249
+FF++ test reals,MSU android test,clean,62,0.10059380749042379
+FF++ test reals,MSU android test,clean,63,0.09833211503315376
+FF++ test reals,MSU android test,clean,64,0.10347933761842132
+FF++ test reals,MSU android test,clean,65,0.09986846016811946
+FF++ test reals,MSU android test,clean,66,0.09457572997497277
+FF++ test reals,MSU android test,clean,67,0.0971590986681754
+FF++ test reals,MSU android test,clean,68,0.10097807713973861
+FF++ test reals,MSU android test,clean,69,0.10090469951884451
+FF++ test reals,MSU android test,clean,70,0.10139168015820088
+FF++ test reals,MSU android test,clean,71,0.09840004788912182
+FF++ test reals,MSU android test,clean,72,0.09932605776096715
+FF++ test reals,MSU android test,clean,73,0.09910295479489362
+FF++ test reals,MSU android test,clean,74,0.09656609671515826
+FF++ test reals,MSU android test,clean,75,0.09825345208112957
+FF++ test reals,MSU android test,clean,76,0.10100528943403875
+FF++ test reals,MSU android test,clean,77,0.09940178378500875
+FF++ test reals,MSU android test,clean,78,0.09852934280032244
+FF++ test reals,MSU android test,clean,79,0.1009153419488018
+FF++ test reals,MSU android test,clean,80,0.09737231881747066
+FF++ test reals,MSU android test,clean,81,0.09743664687003983
+FF++ test reals,MSU android test,clean,82,0.0963213461124579
+FF++ test reals,MSU android test,clean,83,0.09886185632809585
+FF++ test reals,MSU android test,clean,84,0.09926469938951854
+FF++ test reals,MSU android test,clean,85,0.09807102755907326
+FF++ test reals,MSU android test,clean,86,0.10321762324596362
+FF++ test reals,MSU android test,clean,87,0.10114002091758234
+FF++ test reals,MSU android test,clean,88,0.09991813333364341
+FF++ test reals,MSU android test,clean,89,0.09761823137568237
+FF++ test reals,MSU android test,clean,90,0.09666811242296358
+FF++ test reals,MSU android test,clean,91,0.0998555362225475
+FF++ test reals,MSU android test,clean,92,0.09966804160708476
+FF++ test reals,MSU android test,clean,93,0.0994534980295656
+FF++ test reals,MSU android test,clean,94,0.09820894882061015
+FF++ test reals,MSU android test,clean,95,0.09961834268498615
+FF++ test reals,MSU android test,clean,96,0.10205092202199184
+FF++ test reals,MSU android test,clean,97,0.10067598927320676
+FF++ test reals,MSU android test,clean,98,0.10007185773925986
+FF++ test reals,MSU android test,clean,99,0.09709139345745577
+FF++ test reals,MSU android test,A,0,0.14490290599392353
+FF++ test reals,MSU android test,A,1,0.13963004074926655
+FF++ test reals,MSU android test,A,2,0.14158900881171466
+FF++ test reals,MSU android test,A,3,0.14284662680276305
+FF++ test reals,MSU android test,A,4,0.14331013209113408
+FF++ test reals,MSU android test,A,5,0.1411437277412988
+FF++ test reals,MSU android test,A,6,0.1435585335183167
+FF++ test reals,MSU android test,A,7,0.14355905843700878
+FF++ test reals,MSU android test,A,8,0.1420561149844235
+FF++ test reals,MSU android test,A,9,0.14174607134054762
+FF++ test reals,MSU android test,A,10,0.14179490489974356
+FF++ test reals,MSU android test,A,11,0.14365659609444714
+FF++ test reals,MSU android test,A,12,0.14343667090158307
+FF++ test reals,MSU android test,A,13,0.14123296111240569
+FF++ test reals,MSU android test,A,14,0.13997556885809104
+FF++ test reals,MSU android test,A,15,0.14249384135030274
+FF++ test reals,MSU android test,A,16,0.1412017422608205
+FF++ test reals,MSU android test,A,17,0.1425664006310461
+FF++ test reals,MSU android test,A,18,0.1432570498975636
+FF++ test reals,MSU android test,A,19,0.14496991569097073
+FF++ test reals,MSU android test,A,20,0.14204907004207445
+FF++ test reals,MSU android test,A,21,0.14038738868283884
+FF++ test reals,MSU android test,A,22,0.14066908573627535
+FF++ test reals,MSU android test,A,23,0.14273442358160437
+FF++ test reals,MSU android test,A,24,0.14391040287953016
+FF++ test reals,MSU android test,A,25,0.14410011788275012
+FF++ test reals,MSU android test,A,26,0.14331686393851495
+FF++ test reals,MSU android test,A,27,0.1461758973616103
+FF++ test reals,MSU android test,A,28,0.1419602959261983
+FF++ test reals,MSU android test,A,29,0.14225470981951593
+FF++ test reals,MSU android test,A,30,0.14175983262308645
+FF++ test reals,MSU android test,A,31,0.14191771583046542
+FF++ test reals,MSU android test,A,32,0.14148371806103155
+FF++ test reals,MSU android test,A,33,0.1384065382861026
+FF++ test reals,MSU android test,A,34,0.14360554435132755
+FF++ test reals,MSU android test,A,35,0.14461707102593468
+FF++ test reals,MSU android test,A,36,0.14304275119654264
+FF++ test reals,MSU android test,A,37,0.1428511236303711
+FF++ test reals,MSU android test,A,38,0.1418639478835262
+FF++ test reals,MSU android test,A,39,0.14250923025077888
+FF++ test reals,MSU android test,A,40,0.1434933616290648
+FF++ test reals,MSU android test,A,41,0.14151968592578257
+FF++ test reals,MSU android test,A,42,0.1431084558381337
+FF++ test reals,MSU android test,A,43,0.14339341983987008
+FF++ test reals,MSU android test,A,44,0.14208278351886117
+FF++ test reals,MSU android test,A,45,0.14395119424936054
+FF++ test reals,MSU android test,A,46,0.14211672870216896
+FF++ test reals,MSU android test,A,47,0.14438689223639534
+FF++ test reals,MSU android test,A,48,0.14254666873185418
+FF++ test reals,MSU android test,A,49,0.14063951639839578
+FF++ test reals,MSU android test,A,50,0.14612385699376818
+FF++ test reals,MSU android test,A,51,0.13969047743533158
+FF++ test reals,MSU android test,A,52,0.14475946110246918
+FF++ test reals,MSU android test,A,53,0.14382677940314803
+FF++ test reals,MSU android test,A,54,0.1427898395377678
+FF++ test reals,MSU android test,A,55,0.14338936321658036
+FF++ test reals,MSU android test,A,56,0.1461362848934411
+FF++ test reals,MSU android test,A,57,0.14473429480026212
+FF++ test reals,MSU android test,A,58,0.1484565639243729
+FF++ test reals,MSU android test,A,59,0.1432843464586564
+FF++ test reals,MSU android test,A,60,0.1450840434203693
+FF++ test reals,MSU android test,A,61,0.1414555102745947
+FF++ test reals,MSU android test,A,62,0.14663547229371732
+FF++ test reals,MSU android test,A,63,0.14078835243222176
+FF++ test reals,MSU android test,A,64,0.14706745770906382
+FF++ test reals,MSU android test,A,65,0.14221495160061126
+FF++ test reals,MSU android test,A,66,0.13837098393584268
+FF++ test reals,MSU android test,A,67,0.13985838236833592
+FF++ test reals,MSU android test,A,68,0.14467784369733971
+FF++ test reals,MSU android test,A,69,0.14270533947015185
+FF++ test reals,MSU android test,A,70,0.14476236286368271
+FF++ test reals,MSU android test,A,71,0.14225626263032254
+FF++ test reals,MSU android test,A,72,0.14477502303565615
+FF++ test reals,MSU android test,A,73,0.1442454983579884
+FF++ test reals,MSU android test,A,74,0.14157399074387644
+FF++ test reals,MSU android test,A,75,0.14069737628802104
+FF++ test reals,MSU android test,A,76,0.1423899456331541
+FF++ test reals,MSU android test,A,77,0.14250946424443933
+FF++ test reals,MSU android test,A,78,0.1436437907956556
+FF++ test reals,MSU android test,A,79,0.1448887002624586
+FF++ test reals,MSU android test,A,80,0.13900830276910625
+FF++ test reals,MSU android test,A,81,0.1412817412682874
+FF++ test reals,MSU android test,A,82,0.1392481008376505
+FF++ test reals,MSU android test,A,83,0.14255517730408984
+FF++ test reals,MSU android test,A,84,0.14121475866667454
+FF++ test reals,MSU android test,A,85,0.14029840768751
+FF++ test reals,MSU android test,A,86,0.14499012642713538
+FF++ test reals,MSU android test,A,87,0.14354176143753916
+FF++ test reals,MSU android test,A,88,0.14596132949307083
+FF++ test reals,MSU android test,A,89,0.14350961714605637
+FF++ test reals,MSU android test,A,90,0.13828298769497316
+FF++ test reals,MSU android test,A,91,0.14307467954691733
+FF++ test reals,MSU android test,A,92,0.144304009324983
+FF++ test reals,MSU android test,A,93,0.142642237989969
+FF++ test reals,MSU android test,A,94,0.1445959817655873
+FF++ test reals,MSU android test,A,95,0.14472569454705608
+FF++ test reals,MSU android test,A,96,0.14753926769714187
+FF++ test reals,MSU android test,A,97,0.14313563667875062
+FF++ test reals,MSU android test,A,98,0.14121333445103135
+FF++ test reals,MSU android test,A,99,0.1414272867670916
+FF++ test reals,MSU android test,B,0,0.13542126650580188
+FF++ test reals,MSU android test,B,1,0.13105317142268857
+FF++ test reals,MSU android test,B,2,0.135426310387051
+FF++ test reals,MSU android test,B,3,0.13622040422679493
+FF++ test reals,MSU android test,B,4,0.13545037901831547
+FF++ test reals,MSU android test,B,5,0.13337921606254888
+FF++ test reals,MSU android test,B,6,0.1360541548669847
+FF++ test reals,MSU android test,B,7,0.13470483059078608
+FF++ test reals,MSU android test,B,8,0.1355069546613934
+FF++ test reals,MSU android test,B,9,0.13439708827528385
+FF++ test reals,MSU android test,B,10,0.13526522186509515
+FF++ test reals,MSU android test,B,11,0.13644327949712576
+FF++ test reals,MSU android test,B,12,0.1371969466728098
+FF++ test reals,MSU android test,B,13,0.13298594483688708
+FF++ test reals,MSU android test,B,14,0.13131282050867155
+FF++ test reals,MSU android test,B,15,0.13479640080064437
+FF++ test reals,MSU android test,B,16,0.1315697529643045
+FF++ test reals,MSU android test,B,17,0.13464318316300572
+FF++ test reals,MSU android test,B,18,0.1342268722360429
+FF++ test reals,MSU android test,B,19,0.136779491187772
+FF++ test reals,MSU android test,B,20,0.13463613342031477
+FF++ test reals,MSU android test,B,21,0.13418514360660128
+FF++ test reals,MSU android test,B,22,0.13355835644060132
+FF++ test reals,MSU android test,B,23,0.1349118514023333
+FF++ test reals,MSU android test,B,24,0.13686558119664305
+FF++ test reals,MSU android test,B,25,0.1350815258837561
+FF++ test reals,MSU android test,B,26,0.13559417028840492
+FF++ test reals,MSU android test,B,27,0.13791432864684872
+FF++ test reals,MSU android test,B,28,0.1355983763800248
+FF++ test reals,MSU android test,B,29,0.13490341242580328
+FF++ test reals,MSU android test,B,30,0.13461567740315417
+FF++ test reals,MSU android test,B,31,0.13374013183186095
+FF++ test reals,MSU android test,B,32,0.133942230211467
+FF++ test reals,MSU android test,B,33,0.12926044127501868
+FF++ test reals,MSU android test,B,34,0.1338703304479938
+FF++ test reals,MSU android test,B,35,0.13644969897931913
+FF++ test reals,MSU android test,B,36,0.13369165830869845
+FF++ test reals,MSU android test,B,37,0.1352201409222178
+FF++ test reals,MSU android test,B,38,0.13380395394822653
+FF++ test reals,MSU android test,B,39,0.1348479438941741
+FF++ test reals,MSU android test,B,40,0.13555298314211495
+FF++ test reals,MSU android test,B,41,0.13385272959764682
+FF++ test reals,MSU android test,B,42,0.13455695757565644
+FF++ test reals,MSU android test,B,43,0.13480885060282066
+FF++ test reals,MSU android test,B,44,0.1341208863552641
+FF++ test reals,MSU android test,B,45,0.13601167716223417
+FF++ test reals,MSU android test,B,46,0.13372856635082542
+FF++ test reals,MSU android test,B,47,0.13580614312343364
+FF++ test reals,MSU android test,B,48,0.1344438511513837
+FF++ test reals,MSU android test,B,49,0.13354291870545065
+FF++ test reals,MSU android test,B,50,0.1378808604144428
+FF++ test reals,MSU android test,B,51,0.1330287821784797
+FF++ test reals,MSU android test,B,52,0.13689466341535272
+FF++ test reals,MSU android test,B,53,0.1357767700956929
+FF++ test reals,MSU android test,B,54,0.13534697987127453
+FF++ test reals,MSU android test,B,55,0.13638761983325454
+FF++ test reals,MSU android test,B,56,0.13838093116415706
+FF++ test reals,MSU android test,B,57,0.13692501455540418
+FF++ test reals,MSU android test,B,58,0.140564896869515
+FF++ test reals,MSU android test,B,59,0.1354930367732079
+FF++ test reals,MSU android test,B,60,0.13883862873639252
+FF++ test reals,MSU android test,B,61,0.13377544608297853
+FF++ test reals,MSU android test,B,62,0.13673047132826577
+FF++ test reals,MSU android test,B,63,0.13208185573857412
+FF++ test reals,MSU android test,B,64,0.13904249221579779
+FF++ test reals,MSU android test,B,65,0.13427360907608143
+FF++ test reals,MSU android test,B,66,0.13435245420704156
+FF++ test reals,MSU android test,B,67,0.13324739784115502
+FF++ test reals,MSU android test,B,68,0.13671451259371947
+FF++ test reals,MSU android test,B,69,0.13680182973402744
+FF++ test reals,MSU android test,B,70,0.1368381922223625
+FF++ test reals,MSU android test,B,71,0.13349460246201783
+FF++ test reals,MSU android test,B,72,0.13701646359611575
+FF++ test reals,MSU android test,B,73,0.13729261274769877
+FF++ test reals,MSU android test,B,74,0.1325979104267736
+FF++ test reals,MSU android test,B,75,0.13322215600550624
+FF++ test reals,MSU android test,B,76,0.13479451323384728
+FF++ test reals,MSU android test,B,77,0.13328607142989224
+FF++ test reals,MSU android test,B,78,0.135644247511169
+FF++ test reals,MSU android test,B,79,0.135977965901124
+FF++ test reals,MSU android test,B,80,0.13290166541508253
+FF++ test reals,MSU android test,B,81,0.1351218590568788
+FF++ test reals,MSU android test,B,82,0.13308710165484872
+FF++ test reals,MSU android test,B,83,0.13445469371884844
+FF++ test reals,MSU android test,B,84,0.13344475815501866
+FF++ test reals,MSU android test,B,85,0.13174592721351264
+FF++ test reals,MSU android test,B,86,0.13731969557996004
+FF++ test reals,MSU android test,B,87,0.13628534390683233
+FF++ test reals,MSU android test,B,88,0.13689779217231646
+FF++ test reals,MSU android test,B,89,0.1357519439297601
+FF++ test reals,MSU android test,B,90,0.13312959110678024
+FF++ test reals,MSU android test,B,91,0.13536749270355175
+FF++ test reals,MSU android test,B,92,0.13533678629601287
+FF++ test reals,MSU android test,B,93,0.13561249154144273
+FF++ test reals,MSU android test,B,94,0.1348665029595053
+FF++ test reals,MSU android test,B,95,0.13677678273949478
+FF++ test reals,MSU android test,B,96,0.1400878911243595
+FF++ test reals,MSU android test,B,97,0.13649020471681617
+FF++ test reals,MSU android test,B,98,0.13448822280154804
+FF++ test reals,MSU android test,B,99,0.135388499031603
+FF++ test reals,MSU android test,C,0,0.14713424556496113
+FF++ test reals,MSU android test,C,1,0.14278634326558404
+FF++ test reals,MSU android test,C,2,0.14351644602923308
+FF++ test reals,MSU android test,C,3,0.14326822034126518
+FF++ test reals,MSU android test,C,4,0.14338742565975515
+FF++ test reals,MSU android test,C,5,0.13987398190733513
+FF++ test reals,MSU android test,C,6,0.1437531679323163
+FF++ test reals,MSU android test,C,7,0.14275615706667732
+FF++ test reals,MSU android test,C,8,0.14410933442767693
+FF++ test reals,MSU android test,C,9,0.14497035878984832
+FF++ test reals,MSU android test,C,10,0.14289978616566845
+FF++ test reals,MSU android test,C,11,0.14258251154341695
+FF++ test reals,MSU android test,C,12,0.1448203756866433
+FF++ test reals,MSU android test,C,13,0.1433487724056648
+FF++ test reals,MSU android test,C,14,0.14010885121249128
+FF++ test reals,MSU android test,C,15,0.14428424819416108
+FF++ test reals,MSU android test,C,16,0.142188642298279
+FF++ test reals,MSU android test,C,17,0.1443507017451644
+FF++ test reals,MSU android test,C,18,0.14556035050907523
+FF++ test reals,MSU android test,C,19,0.14528715300383288
+FF++ test reals,MSU android test,C,20,0.1431395484167557
+FF++ test reals,MSU android test,C,21,0.14220997637516009
+FF++ test reals,MSU android test,C,22,0.1417831471294786
+FF++ test reals,MSU android test,C,23,0.14139648203428834
+FF++ test reals,MSU android test,C,24,0.14205767022310267
+FF++ test reals,MSU android test,C,25,0.14447527198354848
+FF++ test reals,MSU android test,C,26,0.1440932175620615
+FF++ test reals,MSU android test,C,27,0.14500980554981657
+FF++ test reals,MSU android test,C,28,0.14562745041023906
+FF++ test reals,MSU android test,C,29,0.14569147827040974
+FF++ test reals,MSU android test,C,30,0.14336711977778593
+FF++ test reals,MSU android test,C,31,0.14079144127556287
+FF++ test reals,MSU android test,C,32,0.14277196870535214
+FF++ test reals,MSU android test,C,33,0.14191857265902819
+FF++ test reals,MSU android test,C,34,0.14389392986181138
+FF++ test reals,MSU android test,C,35,0.14377954379019764
+FF++ test reals,MSU android test,C,36,0.14449821866462553
+FF++ test reals,MSU android test,C,37,0.14438362175177133
+FF++ test reals,MSU android test,C,38,0.14564019892200886
+FF++ test reals,MSU android test,C,39,0.14169506341658078
+FF++ test reals,MSU android test,C,40,0.14326071498494297
+FF++ test reals,MSU android test,C,41,0.1437606371547182
+FF++ test reals,MSU android test,C,42,0.1467836960932809
+FF++ test reals,MSU android test,C,43,0.1419472259571779
+FF++ test reals,MSU android test,C,44,0.14079697786605871
+FF++ test reals,MSU android test,C,45,0.14322044623204855
+FF++ test reals,MSU android test,C,46,0.14152947240334157
+FF++ test reals,MSU android test,C,47,0.1454452822131027
+FF++ test reals,MSU android test,C,48,0.14319948231470736
+FF++ test reals,MSU android test,C,49,0.14041785073101787
+FF++ test reals,MSU android test,C,50,0.14409539844528307
+FF++ test reals,MSU android test,C,51,0.1422922319819908
+FF++ test reals,MSU android test,C,52,0.1445813738883146
+FF++ test reals,MSU android test,C,53,0.1428676727399889
+FF++ test reals,MSU android test,C,54,0.14210559087915398
+FF++ test reals,MSU android test,C,55,0.144927534128231
+FF++ test reals,MSU android test,C,56,0.14709162016301436
+FF++ test reals,MSU android test,C,57,0.1473719515786467
+FF++ test reals,MSU android test,C,58,0.1486025972568834
+FF++ test reals,MSU android test,C,59,0.14295566056114506
+FF++ test reals,MSU android test,C,60,0.14630755640678084
+FF++ test reals,MSU android test,C,61,0.14459791414445577
+FF++ test reals,MSU android test,C,62,0.1467030248868264
+FF++ test reals,MSU android test,C,63,0.14286912354559433
+FF++ test reals,MSU android test,C,64,0.14717886961083382
+FF++ test reals,MSU android test,C,65,0.14245485649188439
+FF++ test reals,MSU android test,C,66,0.13886047487883557
+FF++ test reals,MSU android test,C,67,0.14136996517986855
+FF++ test reals,MSU android test,C,68,0.14455318902331848
+FF++ test reals,MSU android test,C,69,0.1427124670344475
+FF++ test reals,MSU android test,C,70,0.14440228178000147
+FF++ test reals,MSU android test,C,71,0.14301231797637426
+FF++ test reals,MSU android test,C,72,0.1440183279111955
+FF++ test reals,MSU android test,C,73,0.14430133151445812
+FF++ test reals,MSU android test,C,74,0.14544733751188366
+FF++ test reals,MSU android test,C,75,0.14358724628603525
+FF++ test reals,MSU android test,C,76,0.14174532569065557
+FF++ test reals,MSU android test,C,77,0.14416122299127032
+FF++ test reals,MSU android test,C,78,0.14072288739426275
+FF++ test reals,MSU android test,C,79,0.1460445459280031
+FF++ test reals,MSU android test,C,80,0.14167124839215317
+FF++ test reals,MSU android test,C,81,0.14357066569404964
+FF++ test reals,MSU android test,C,82,0.1416589029086217
+FF++ test reals,MSU android test,C,83,0.14162975072083883
+FF++ test reals,MSU android test,C,84,0.1429099235772937
+FF++ test reals,MSU android test,C,85,0.14343320237319412
+FF++ test reals,MSU android test,C,86,0.14618047366040088
+FF++ test reals,MSU android test,C,87,0.14605447753623801
+FF++ test reals,MSU android test,C,88,0.146060392594773
+FF++ test reals,MSU android test,C,89,0.14320777161253861
+FF++ test reals,MSU android test,C,90,0.13981896133158278
+FF++ test reals,MSU android test,C,91,0.1442810513749384
+FF++ test reals,MSU android test,C,92,0.14554666964286112
+FF++ test reals,MSU android test,C,93,0.1429839365336667
+FF++ test reals,MSU android test,C,94,0.1431624498126287
+FF++ test reals,MSU android test,C,95,0.14561694994477925
+FF++ test reals,MSU android test,C,96,0.14928101970887608
+FF++ test reals,MSU android test,C,97,0.14475239304529142
+FF++ test reals,MSU android test,C,98,0.14212542268389816
+FF++ test reals,MSU android test,C,99,0.14333170201646395
+FF++ test reals,OULU,clean,0,0.10787704293406097
+FF++ test reals,OULU,clean,1,0.10918949347437623
+FF++ test reals,OULU,clean,2,0.10579941526694947
+FF++ test reals,OULU,clean,3,0.10521305791852331
+FF++ test reals,OULU,clean,4,0.10339272748213357
+FF++ test reals,OULU,clean,5,0.10679060834611986
+FF++ test reals,OULU,clean,6,0.10533805194710455
+FF++ test reals,OULU,clean,7,0.10706800216312473
+FF++ test reals,OULU,clean,8,0.10295858105014632
+FF++ test reals,OULU,clean,9,0.10169951247252218
+FF++ test reals,OULU,clean,10,0.10245973778070239
+FF++ test reals,OULU,clean,11,0.10548106244762101
+FF++ test reals,OULU,clean,12,0.10382033552065684
+FF++ test reals,OULU,clean,13,0.1059759828560991
+FF++ test reals,OULU,clean,14,0.10140414943024689
+FF++ test reals,OULU,clean,15,0.10049318020429698
+FF++ test reals,OULU,clean,16,0.10505939926507368
+FF++ test reals,OULU,clean,17,0.10263612860871119
+FF++ test reals,OULU,clean,18,0.10790630321282402
+FF++ test reals,OULU,clean,19,0.10379767974301979
+FF++ test reals,OULU,clean,20,0.1046162974521696
+FF++ test reals,OULU,clean,21,0.10222985125185557
+FF++ test reals,OULU,clean,22,0.10701723532775498
+FF++ test reals,OULU,clean,23,0.10320683075418069
+FF++ test reals,OULU,clean,24,0.10585950061301341
+FF++ test reals,OULU,clean,25,0.10292565502704365
+FF++ test reals,OULU,clean,26,0.10709582267957263
+FF++ test reals,OULU,clean,27,0.10722472138220951
+FF++ test reals,OULU,clean,28,0.10984870568533811
+FF++ test reals,OULU,clean,29,0.10493066743515245
+FF++ test reals,OULU,clean,30,0.104365422866878
+FF++ test reals,OULU,clean,31,0.10283615164087712
+FF++ test reals,OULU,clean,32,0.10603496393936052
+FF++ test reals,OULU,clean,33,0.10258745588682494
+FF++ test reals,OULU,clean,34,0.10306710475111958
+FF++ test reals,OULU,clean,35,0.10372381389767993
+FF++ test reals,OULU,clean,36,0.10015634511824567
+FF++ test reals,OULU,clean,37,0.10660071516390435
+FF++ test reals,OULU,clean,38,0.10295208763184194
+FF++ test reals,OULU,clean,39,0.10820219138809772
+FF++ test reals,OULU,clean,40,0.10683596148268215
+FF++ test reals,OULU,clean,41,0.10621146910972623
+FF++ test reals,OULU,clean,42,0.10434150962591149
+FF++ test reals,OULU,clean,43,0.10575066393972765
+FF++ test reals,OULU,clean,44,0.10733671335464745
+FF++ test reals,OULU,clean,45,0.10448228582386765
+FF++ test reals,OULU,clean,46,0.10210951763166731
+FF++ test reals,OULU,clean,47,0.09784331024515236
+FF++ test reals,OULU,clean,48,0.10445000355188983
+FF++ test reals,OULU,clean,49,0.10084847331693503
+FF++ test reals,OULU,clean,50,0.10309282695799604
+FF++ test reals,OULU,clean,51,0.10200778690224643
+FF++ test reals,OULU,clean,52,0.10764408557299499
+FF++ test reals,OULU,clean,53,0.10085576660508266
+FF++ test reals,OULU,clean,54,0.10457572622623434
+FF++ test reals,OULU,clean,55,0.10363824066986371
+FF++ test reals,OULU,clean,56,0.10363438262245284
+FF++ test reals,OULU,clean,57,0.10438552588285344
+FF++ test reals,OULU,clean,58,0.1066354215856391
+FF++ test reals,OULU,clean,59,0.10118211652244291
+FF++ test reals,OULU,clean,60,0.10604295503388306
+FF++ test reals,OULU,clean,61,0.10411835383004853
+FF++ test reals,OULU,clean,62,0.10533081540465261
+FF++ test reals,OULU,clean,63,0.10513681526565843
+FF++ test reals,OULU,clean,64,0.10291796370443995
+FF++ test reals,OULU,clean,65,0.10384273107629705
+FF++ test reals,OULU,clean,66,0.10148223735281947
+FF++ test reals,OULU,clean,67,0.10665327466463914
+FF++ test reals,OULU,clean,68,0.10124634082881556
+FF++ test reals,OULU,clean,69,0.1032644924582029
+FF++ test reals,OULU,clean,70,0.10698071287675592
+FF++ test reals,OULU,clean,71,0.10478152139088559
+FF++ test reals,OULU,clean,72,0.1026096239610168
+FF++ test reals,OULU,clean,73,0.10162920995577052
+FF++ test reals,OULU,clean,74,0.10822314427554858
+FF++ test reals,OULU,clean,75,0.10179913495109716
+FF++ test reals,OULU,clean,76,0.10201646648357876
+FF++ test reals,OULU,clean,77,0.1046775563891984
+FF++ test reals,OULU,clean,78,0.10474708101738628
+FF++ test reals,OULU,clean,79,0.10234803141791948
+FF++ test reals,OULU,clean,80,0.10774658208845134
+FF++ test reals,OULU,clean,81,0.10575304505400673
+FF++ test reals,OULU,clean,82,0.10503896924660916
+FF++ test reals,OULU,clean,83,0.10818660276689496
+FF++ test reals,OULU,clean,84,0.10308029423403298
+FF++ test reals,OULU,clean,85,0.10662165058829709
+FF++ test reals,OULU,clean,86,0.10842217799807674
+FF++ test reals,OULU,clean,87,0.10665618029139301
+FF++ test reals,OULU,clean,88,0.10595312045340854
+FF++ test reals,OULU,clean,89,0.10311071432936592
+FF++ test reals,OULU,clean,90,0.10604040893587907
+FF++ test reals,OULU,clean,91,0.10569364808967929
+FF++ test reals,OULU,clean,92,0.10368253815848627
+FF++ test reals,OULU,clean,93,0.1061041724211802
+FF++ test reals,OULU,clean,94,0.1074124359823756
+FF++ test reals,OULU,clean,95,0.10909162361220615
+FF++ test reals,OULU,clean,96,0.10869020525508466
+FF++ test reals,OULU,clean,97,0.10010332804880573
+FF++ test reals,OULU,clean,98,0.10477080129044714
+FF++ test reals,OULU,clean,99,0.10780424579674186
+FF++ test reals,OULU,A,0,0.16467232757536632
+FF++ test reals,OULU,A,1,0.16631388133118863
+FF++ test reals,OULU,A,2,0.1659769625027896
+FF++ test reals,OULU,A,3,0.16373382022845107
+FF++ test reals,OULU,A,4,0.16499912472884404
+FF++ test reals,OULU,A,5,0.1677787399191195
+FF++ test reals,OULU,A,6,0.16550759735557907
+FF++ test reals,OULU,A,7,0.1690225913037211
+FF++ test reals,OULU,A,8,0.16666226252353633
+FF++ test reals,OULU,A,9,0.16520409958727855
+FF++ test reals,OULU,A,10,0.16212010565832857
+FF++ test reals,OULU,A,11,0.1663281768873608
+FF++ test reals,OULU,A,12,0.1643995170820003
+FF++ test reals,OULU,A,13,0.1680440910256098
+FF++ test reals,OULU,A,14,0.16150311809569917
+FF++ test reals,OULU,A,15,0.16312550785950464
+FF++ test reals,OULU,A,16,0.16343002135708584
+FF++ test reals,OULU,A,17,0.16357308586325026
+FF++ test reals,OULU,A,18,0.1669981176916897
+FF++ test reals,OULU,A,19,0.16456179692819894
+FF++ test reals,OULU,A,20,0.16316588755517358
+FF++ test reals,OULU,A,21,0.16256124205545763
+FF++ test reals,OULU,A,22,0.16758899333969213
+FF++ test reals,OULU,A,23,0.16162825111394152
+FF++ test reals,OULU,A,24,0.1659786856466532
+FF++ test reals,OULU,A,25,0.15857432466745314
+FF++ test reals,OULU,A,26,0.16428733175325894
+FF++ test reals,OULU,A,27,0.16867204363811084
+FF++ test reals,OULU,A,28,0.16741688925606457
+FF++ test reals,OULU,A,29,0.16216071344990057
+FF++ test reals,OULU,A,30,0.1621882442582474
+FF++ test reals,OULU,A,31,0.16456033742231746
+FF++ test reals,OULU,A,32,0.1662522890537148
+FF++ test reals,OULU,A,33,0.16188544624182422
+FF++ test reals,OULU,A,34,0.1620403900395555
+FF++ test reals,OULU,A,35,0.165991259147662
+FF++ test reals,OULU,A,36,0.16211308481820774
+FF++ test reals,OULU,A,37,0.1662846624445904
+FF++ test reals,OULU,A,38,0.16122196901623864
+FF++ test reals,OULU,A,39,0.16616084219228
+FF++ test reals,OULU,A,40,0.16708888142856404
+FF++ test reals,OULU,A,41,0.16368105029700786
+FF++ test reals,OULU,A,42,0.16345403182992957
+FF++ test reals,OULU,A,43,0.1659314095234965
+FF++ test reals,OULU,A,44,0.16406850186751454
+FF++ test reals,OULU,A,45,0.1633526896964499
+FF++ test reals,OULU,A,46,0.16214405561825584
+FF++ test reals,OULU,A,47,0.16035651808621676
+FF++ test reals,OULU,A,48,0.16338184581177728
+FF++ test reals,OULU,A,49,0.16053587784006496
+FF++ test reals,OULU,A,50,0.16332996386792287
+FF++ test reals,OULU,A,51,0.1629868936808916
+FF++ test reals,OULU,A,52,0.16543668914140586
+FF++ test reals,OULU,A,53,0.16220684393829465
+FF++ test reals,OULU,A,54,0.1641830725552662
+FF++ test reals,OULU,A,55,0.1634965974822742
+FF++ test reals,OULU,A,56,0.1599945392127995
+FF++ test reals,OULU,A,57,0.16384133293270509
+FF++ test reals,OULU,A,58,0.16827933069300638
+FF++ test reals,OULU,A,59,0.1609290317876182
+FF++ test reals,OULU,A,60,0.16434413889048916
+FF++ test reals,OULU,A,61,0.16471301156800644
+FF++ test reals,OULU,A,62,0.16375000538600926
+FF++ test reals,OULU,A,63,0.16307012734992465
+FF++ test reals,OULU,A,64,0.16290050506004095
+FF++ test reals,OULU,A,65,0.1648098621800247
+FF++ test reals,OULU,A,66,0.16069515239193688
+FF++ test reals,OULU,A,67,0.16717246760437776
+FF++ test reals,OULU,A,68,0.16329596561074045
+FF++ test reals,OULU,A,69,0.1617670032460734
+FF++ test reals,OULU,A,70,0.16820519132285217
+FF++ test reals,OULU,A,71,0.16302679783983454
+FF++ test reals,OULU,A,72,0.16556560760545835
+FF++ test reals,OULU,A,73,0.16529293800517486
+FF++ test reals,OULU,A,74,0.1659023993567903
+FF++ test reals,OULU,A,75,0.16313146525210787
+FF++ test reals,OULU,A,76,0.16332147022114984
+FF++ test reals,OULU,A,77,0.16582095712706257
+FF++ test reals,OULU,A,78,0.1645947878760583
+FF++ test reals,OULU,A,79,0.1641997074281134
+FF++ test reals,OULU,A,80,0.1709465555397074
+FF++ test reals,OULU,A,81,0.1635608969475224
+FF++ test reals,OULU,A,82,0.16571149292608522
+FF++ test reals,OULU,A,83,0.16386184997664666
+FF++ test reals,OULU,A,84,0.16516195084519492
+FF++ test reals,OULU,A,85,0.16496884451846228
+FF++ test reals,OULU,A,86,0.16627804325636086
+FF++ test reals,OULU,A,87,0.16554816597446864
+FF++ test reals,OULU,A,88,0.1636778974111146
+FF++ test reals,OULU,A,89,0.1616341075300185
+FF++ test reals,OULU,A,90,0.16215417019588774
+FF++ test reals,OULU,A,91,0.1662062031558289
+FF++ test reals,OULU,A,92,0.1644005770289101
+FF++ test reals,OULU,A,93,0.16496795326239821
+FF++ test reals,OULU,A,94,0.16872916309379526
+FF++ test reals,OULU,A,95,0.16804147910882605
+FF++ test reals,OULU,A,96,0.16576711558998047
+FF++ test reals,OULU,A,97,0.15899900466895467
+FF++ test reals,OULU,A,98,0.16593533157891383
+FF++ test reals,OULU,A,99,0.1680547944578601
+FF++ test reals,OULU,B,0,0.15215090099888728
+FF++ test reals,OULU,B,1,0.15906030718115538
+FF++ test reals,OULU,B,2,0.15481331090662653
+FF++ test reals,OULU,B,3,0.15616738446497447
+FF++ test reals,OULU,B,4,0.15344768527682673
+FF++ test reals,OULU,B,5,0.1566886542977266
+FF++ test reals,OULU,B,6,0.15799285920312212
+FF++ test reals,OULU,B,7,0.16056379583536495
+FF++ test reals,OULU,B,8,0.15750434248670375
+FF++ test reals,OULU,B,9,0.15502039093105102
+FF++ test reals,OULU,B,10,0.15320559601701378
+FF++ test reals,OULU,B,11,0.15904510133317729
+FF++ test reals,OULU,B,12,0.15562344774888803
+FF++ test reals,OULU,B,13,0.1568509373565692
+FF++ test reals,OULU,B,14,0.15243090594121966
+FF++ test reals,OULU,B,15,0.15245394369443632
+FF++ test reals,OULU,B,16,0.15403036184135166
+FF++ test reals,OULU,B,17,0.15367011580675793
+FF++ test reals,OULU,B,18,0.15504467359073804
+FF++ test reals,OULU,B,19,0.15309653139713575
+FF++ test reals,OULU,B,20,0.1572176132901606
+FF++ test reals,OULU,B,21,0.15590029645828496
+FF++ test reals,OULU,B,22,0.15669405137663972
+FF++ test reals,OULU,B,23,0.1507353991761362
+FF++ test reals,OULU,B,24,0.15728125403159954
+FF++ test reals,OULU,B,25,0.14972314637309125
+FF++ test reals,OULU,B,26,0.15544731742996998
+FF++ test reals,OULU,B,27,0.15985220635364916
+FF++ test reals,OULU,B,28,0.15998747793018264
+FF++ test reals,OULU,B,29,0.1522997232808354
+FF++ test reals,OULU,B,30,0.15156170488579246
+FF++ test reals,OULU,B,31,0.1536449203018635
+FF++ test reals,OULU,B,32,0.15318541197664137
+FF++ test reals,OULU,B,33,0.1508657636914177
+FF++ test reals,OULU,B,34,0.15054637941289162
+FF++ test reals,OULU,B,35,0.1542921268920785
+FF++ test reals,OULU,B,36,0.15187435429381146
+FF++ test reals,OULU,B,37,0.1589777173382818
+FF++ test reals,OULU,B,38,0.15312876885625748
+FF++ test reals,OULU,B,39,0.15823713401330597
+FF++ test reals,OULU,B,40,0.15566647639298337
+FF++ test reals,OULU,B,41,0.15479993037340511
+FF++ test reals,OULU,B,42,0.15406162885979047
+FF++ test reals,OULU,B,43,0.15618908058809433
+FF++ test reals,OULU,B,44,0.1544721492944472
+FF++ test reals,OULU,B,45,0.1524286951729854
+FF++ test reals,OULU,B,46,0.1511735710298736
+FF++ test reals,OULU,B,47,0.15226131474103788
+FF++ test reals,OULU,B,48,0.1506757319323624
+FF++ test reals,OULU,B,49,0.15091681580203975
+FF++ test reals,OULU,B,50,0.15118676867946013
+FF++ test reals,OULU,B,51,0.15628373397667605
+FF++ test reals,OULU,B,52,0.1540477317934421
+FF++ test reals,OULU,B,53,0.15521857225414948
+FF++ test reals,OULU,B,54,0.1543158779374032
+FF++ test reals,OULU,B,55,0.15180641579089915
+FF++ test reals,OULU,B,56,0.1511053267209359
+FF++ test reals,OULU,B,57,0.15402860873109114
+FF++ test reals,OULU,B,58,0.15701745756218521
+FF++ test reals,OULU,B,59,0.15268832174868052
+FF++ test reals,OULU,B,60,0.153156746846542
+FF++ test reals,OULU,B,61,0.15509327584397425
+FF++ test reals,OULU,B,62,0.15379751752324555
+FF++ test reals,OULU,B,63,0.15227516324595358
+FF++ test reals,OULU,B,64,0.15195651410925848
+FF++ test reals,OULU,B,65,0.154956778147473
+FF++ test reals,OULU,B,66,0.1536672167049451
+FF++ test reals,OULU,B,67,0.15853160437057756
+FF++ test reals,OULU,B,68,0.1516222349998766
+FF++ test reals,OULU,B,69,0.15234785603372636
+FF++ test reals,OULU,B,70,0.15854759978392208
+FF++ test reals,OULU,B,71,0.15376557180661
+FF++ test reals,OULU,B,72,0.15571246988301013
+FF++ test reals,OULU,B,73,0.1560933979630117
+FF++ test reals,OULU,B,74,0.15832232344280683
+FF++ test reals,OULU,B,75,0.15395407538493044
+FF++ test reals,OULU,B,76,0.15743845968662518
+FF++ test reals,OULU,B,77,0.15537221502604348
+FF++ test reals,OULU,B,78,0.1546219932755184
+FF++ test reals,OULU,B,79,0.15361138836631483
+FF++ test reals,OULU,B,80,0.1578025533023366
+FF++ test reals,OULU,B,81,0.15330578383418425
+FF++ test reals,OULU,B,82,0.1572048836905937
+FF++ test reals,OULU,B,83,0.1544585929247968
+FF++ test reals,OULU,B,84,0.1552732623785893
+FF++ test reals,OULU,B,85,0.1566427551445284
+FF++ test reals,OULU,B,86,0.15454997727904818
+FF++ test reals,OULU,B,87,0.1567304683387154
+FF++ test reals,OULU,B,88,0.15455595735364014
+FF++ test reals,OULU,B,89,0.15069496299096174
+FF++ test reals,OULU,B,90,0.15314431523972738
+FF++ test reals,OULU,B,91,0.15692209299677007
+FF++ test reals,OULU,B,92,0.15581427319333718
+FF++ test reals,OULU,B,93,0.15345096710627404
+FF++ test reals,OULU,B,94,0.15785070306405924
+FF++ test reals,OULU,B,95,0.15754450609356185
+FF++ test reals,OULU,B,96,0.15691740875274185
+FF++ test reals,OULU,B,97,0.1495594184357092
+FF++ test reals,OULU,B,98,0.1578873634943374
+FF++ test reals,OULU,B,99,0.156032558215089
+FF++ test reals,OULU,C,0,0.17350395863387913
+FF++ test reals,OULU,C,1,0.175630880399527
+FF++ test reals,OULU,C,2,0.17583283630686752
+FF++ test reals,OULU,C,3,0.17070446379586857
+FF++ test reals,OULU,C,4,0.17166685558025518
+FF++ test reals,OULU,C,5,0.17448847633959286
+FF++ test reals,OULU,C,6,0.1738699938126511
+FF++ test reals,OULU,C,7,0.1738870353488009
+FF++ test reals,OULU,C,8,0.17251446942246096
+FF++ test reals,OULU,C,9,0.17548190911235695
+FF++ test reals,OULU,C,10,0.17053548677040498
+FF++ test reals,OULU,C,11,0.17360212233407646
+FF++ test reals,OULU,C,12,0.17284690818295356
+FF++ test reals,OULU,C,13,0.17494281750485507
+FF++ test reals,OULU,C,14,0.16850420599066096
+FF++ test reals,OULU,C,15,0.16992910358142588
+FF++ test reals,OULU,C,16,0.172513359292346
+FF++ test reals,OULU,C,17,0.17232671170796143
+FF++ test reals,OULU,C,18,0.17434095415347972
+FF++ test reals,OULU,C,19,0.17244033693086713
+FF++ test reals,OULU,C,20,0.17224177110364414
+FF++ test reals,OULU,C,21,0.17032145080681627
+FF++ test reals,OULU,C,22,0.17539665852308373
+FF++ test reals,OULU,C,23,0.17241335444767714
+FF++ test reals,OULU,C,24,0.1712732841456317
+FF++ test reals,OULU,C,25,0.16878973451582757
+FF++ test reals,OULU,C,26,0.1706347606736487
+FF++ test reals,OULU,C,27,0.17474116303774423
+FF++ test reals,OULU,C,28,0.17362796291593252
+FF++ test reals,OULU,C,29,0.17093915662672954
+FF++ test reals,OULU,C,30,0.17112898685545508
+FF++ test reals,OULU,C,31,0.1727609275174804
+FF++ test reals,OULU,C,32,0.17184004459825797
+FF++ test reals,OULU,C,33,0.17443526577683865
+FF++ test reals,OULU,C,34,0.1692404246770014
+FF++ test reals,OULU,C,35,0.17381455766460263
+FF++ test reals,OULU,C,36,0.16746110957719207
+FF++ test reals,OULU,C,37,0.17556499201966336
+FF++ test reals,OULU,C,38,0.17128233671553605
+FF++ test reals,OULU,C,39,0.17651223481265
+FF++ test reals,OULU,C,40,0.17610125940797872
+FF++ test reals,OULU,C,41,0.1737945640426095
+FF++ test reals,OULU,C,42,0.1715788562386784
+FF++ test reals,OULU,C,43,0.17339175708822507
+FF++ test reals,OULU,C,44,0.1712468046545612
+FF++ test reals,OULU,C,45,0.17015484312672102
+FF++ test reals,OULU,C,46,0.17087837748868706
+FF++ test reals,OULU,C,47,0.1694645222149842
+FF++ test reals,OULU,C,48,0.17180434452808724
+FF++ test reals,OULU,C,49,0.16740741219014765
+FF++ test reals,OULU,C,50,0.17345573370501555
+FF++ test reals,OULU,C,51,0.1710066343960781
+FF++ test reals,OULU,C,52,0.1746859815103461
+FF++ test reals,OULU,C,53,0.1724012409429192
+FF++ test reals,OULU,C,54,0.170691779938422
+FF++ test reals,OULU,C,55,0.17201079991001755
+FF++ test reals,OULU,C,56,0.16904917999707747
+FF++ test reals,OULU,C,57,0.17414040934697228
+FF++ test reals,OULU,C,58,0.1738984490300557
+FF++ test reals,OULU,C,59,0.17003784306800585
+FF++ test reals,OULU,C,60,0.1717214022582958
+FF++ test reals,OULU,C,61,0.16896694635556075
+FF++ test reals,OULU,C,62,0.17401622584106624
+FF++ test reals,OULU,C,63,0.17142642973616962
+FF++ test reals,OULU,C,64,0.17345138676700955
+FF++ test reals,OULU,C,65,0.17423803539664684
+FF++ test reals,OULU,C,66,0.1708610494524363
+FF++ test reals,OULU,C,67,0.17336384008903227
+FF++ test reals,OULU,C,68,0.17390708772187713
+FF++ test reals,OULU,C,69,0.17262261113099342
+FF++ test reals,OULU,C,70,0.17014335958531435
+FF++ test reals,OULU,C,71,0.17148091388199882
+FF++ test reals,OULU,C,72,0.1741217497508436
+FF++ test reals,OULU,C,73,0.16898368011371723
+FF++ test reals,OULU,C,74,0.17567473806129463
+FF++ test reals,OULU,C,75,0.1722706555508977
+FF++ test reals,OULU,C,76,0.17037112551087175
+FF++ test reals,OULU,C,77,0.17443904017703593
+FF++ test reals,OULU,C,78,0.1754753797837072
+FF++ test reals,OULU,C,79,0.1717898824738926
+FF++ test reals,OULU,C,80,0.1797299288658123
+FF++ test reals,OULU,C,81,0.17271126021628636
+FF++ test reals,OULU,C,82,0.16847562507392677
+FF++ test reals,OULU,C,83,0.17751323698663235
+FF++ test reals,OULU,C,84,0.17341574225250378
+FF++ test reals,OULU,C,85,0.17398927830416966
+FF++ test reals,OULU,C,86,0.17190550695712759
+FF++ test reals,OULU,C,87,0.1730026045555766
+FF++ test reals,OULU,C,88,0.1726547948989392
+FF++ test reals,OULU,C,89,0.17300020953653394
+FF++ test reals,OULU,C,90,0.17134166157203223
+FF++ test reals,OULU,C,91,0.17168896601862071
+FF++ test reals,OULU,C,92,0.17241860770157968
+FF++ test reals,OULU,C,93,0.17741640362225608
+FF++ test reals,OULU,C,94,0.173878304677757
+FF++ test reals,OULU,C,95,0.17612466263217064
+FF++ test reals,OULU,C,96,0.17785971456536886
+FF++ test reals,OULU,C,97,0.16597466714177234
+FF++ test reals,OULU,C,98,0.1706862851487756
+FF++ test reals,OULU,C,99,0.1759630863458863
+Celeb-DF test reals,MSU android test,clean,0,0.11025097041289955
+Celeb-DF test reals,MSU android test,clean,1,0.11383985265634955
+Celeb-DF test reals,MSU android test,clean,2,0.11036835293957559
+Celeb-DF test reals,MSU android test,clean,3,0.11216046094283483
+Celeb-DF test reals,MSU android test,clean,4,0.11427029319447035
+Celeb-DF test reals,MSU android test,clean,5,0.11251219493661191
+Celeb-DF test reals,MSU android test,clean,6,0.10994081077938267
+Celeb-DF test reals,MSU android test,clean,7,0.10979208142432029
+Celeb-DF test reals,MSU android test,clean,8,0.11221194759116004
+Celeb-DF test reals,MSU android test,clean,9,0.11011005227468607
+Celeb-DF test reals,MSU android test,clean,10,0.11481767864648074
+Celeb-DF test reals,MSU android test,clean,11,0.11218175395226826
+Celeb-DF test reals,MSU android test,clean,12,0.11039489519296275
+Celeb-DF test reals,MSU android test,clean,13,0.11179674216225566
+Celeb-DF test reals,MSU android test,clean,14,0.11369789742544478
+Celeb-DF test reals,MSU android test,clean,15,0.10654300511801784
+Celeb-DF test reals,MSU android test,clean,16,0.10744245110388473
+Celeb-DF test reals,MSU android test,clean,17,0.11187542737673173
+Celeb-DF test reals,MSU android test,clean,18,0.11038259120142158
+Celeb-DF test reals,MSU android test,clean,19,0.11003142167937563
+Celeb-DF test reals,MSU android test,clean,20,0.11140126551591223
+Celeb-DF test reals,MSU android test,clean,21,0.10780517475570273
+Celeb-DF test reals,MSU android test,clean,22,0.11284948505969794
+Celeb-DF test reals,MSU android test,clean,23,0.11433394554791176
+Celeb-DF test reals,MSU android test,clean,24,0.10720372030471692
+Celeb-DF test reals,MSU android test,clean,25,0.10964547465180274
+Celeb-DF test reals,MSU android test,clean,26,0.11063638374212603
+Celeb-DF test reals,MSU android test,clean,27,0.1113238479312244
+Celeb-DF test reals,MSU android test,clean,28,0.11252730224412089
+Celeb-DF test reals,MSU android test,clean,29,0.11255881835327752
+Celeb-DF test reals,MSU android test,clean,30,0.10982725517744996
+Celeb-DF test reals,MSU android test,clean,31,0.11063618769332662
+Celeb-DF test reals,MSU android test,clean,32,0.11021097379227385
+Celeb-DF test reals,MSU android test,clean,33,0.11234026816434994
+Celeb-DF test reals,MSU android test,clean,34,0.11296215933953668
+Celeb-DF test reals,MSU android test,clean,35,0.11091502025271716
+Celeb-DF test reals,MSU android test,clean,36,0.10751595643788292
+Celeb-DF test reals,MSU android test,clean,37,0.11064973757397167
+Celeb-DF test reals,MSU android test,clean,38,0.11239604222857302
+Celeb-DF test reals,MSU android test,clean,39,0.11026582589295719
+Celeb-DF test reals,MSU android test,clean,40,0.11067584145632692
+Celeb-DF test reals,MSU android test,clean,41,0.10897302980687895
+Celeb-DF test reals,MSU android test,clean,42,0.11341168451159422
+Celeb-DF test reals,MSU android test,clean,43,0.11181186496982853
+Celeb-DF test reals,MSU android test,clean,44,0.11081305512706763
+Celeb-DF test reals,MSU android test,clean,45,0.11285432553501984
+Celeb-DF test reals,MSU android test,clean,46,0.10914799014888654
+Celeb-DF test reals,MSU android test,clean,47,0.11088469617525298
+Celeb-DF test reals,MSU android test,clean,48,0.11214373159415514
+Celeb-DF test reals,MSU android test,clean,49,0.10990544297069205
+Celeb-DF test reals,MSU android test,clean,50,0.10994053208793941
+Celeb-DF test reals,MSU android test,clean,51,0.11225899472092404
+Celeb-DF test reals,MSU android test,clean,52,0.11484362394819225
+Celeb-DF test reals,MSU android test,clean,53,0.11226046118819966
+Celeb-DF test reals,MSU android test,clean,54,0.11245309624054345
+Celeb-DF test reals,MSU android test,clean,55,0.11222373237391858
+Celeb-DF test reals,MSU android test,clean,56,0.11211433569985729
+Celeb-DF test reals,MSU android test,clean,57,0.11113496868273387
+Celeb-DF test reals,MSU android test,clean,58,0.1124670466529647
+Celeb-DF test reals,MSU android test,clean,59,0.11203136808365377
+Celeb-DF test reals,MSU android test,clean,60,0.11012579579409598
+Celeb-DF test reals,MSU android test,clean,61,0.11131768638231954
+Celeb-DF test reals,MSU android test,clean,62,0.11131022970002968
+Celeb-DF test reals,MSU android test,clean,63,0.10878361993159968
+Celeb-DF test reals,MSU android test,clean,64,0.10677676012485637
+Celeb-DF test reals,MSU android test,clean,65,0.11288372231660482
+Celeb-DF test reals,MSU android test,clean,66,0.11211553392476858
+Celeb-DF test reals,MSU android test,clean,67,0.11341153753278155
+Celeb-DF test reals,MSU android test,clean,68,0.11175987445624624
+Celeb-DF test reals,MSU android test,clean,69,0.11222863515616766
+Celeb-DF test reals,MSU android test,clean,70,0.11022838011579328
+Celeb-DF test reals,MSU android test,clean,71,0.11277194270241697
+Celeb-DF test reals,MSU android test,clean,72,0.11188768256876847
+Celeb-DF test reals,MSU android test,clean,73,0.11279865570520453
+Celeb-DF test reals,MSU android test,clean,74,0.11371837810347563
+Celeb-DF test reals,MSU android test,clean,75,0.11261503967558673
+Celeb-DF test reals,MSU android test,clean,76,0.11033254837687334
+Celeb-DF test reals,MSU android test,clean,77,0.10899299094160142
+Celeb-DF test reals,MSU android test,clean,78,0.11071693076737565
+Celeb-DF test reals,MSU android test,clean,79,0.11377384674569546
+Celeb-DF test reals,MSU android test,clean,80,0.11100777356604485
+Celeb-DF test reals,MSU android test,clean,81,0.11566241417181189
+Celeb-DF test reals,MSU android test,clean,82,0.11366452465615717
+Celeb-DF test reals,MSU android test,clean,83,0.10788658275011409
+Celeb-DF test reals,MSU android test,clean,84,0.10952671093246824
+Celeb-DF test reals,MSU android test,clean,85,0.11320991011065518
+Celeb-DF test reals,MSU android test,clean,86,0.10767648267316865
+Celeb-DF test reals,MSU android test,clean,87,0.11111652453404908
+Celeb-DF test reals,MSU android test,clean,88,0.1119048781838381
+Celeb-DF test reals,MSU android test,clean,89,0.11030957468776093
+Celeb-DF test reals,MSU android test,clean,90,0.11199612927701974
+Celeb-DF test reals,MSU android test,clean,91,0.11198531951794122
+Celeb-DF test reals,MSU android test,clean,92,0.10909976884022532
+Celeb-DF test reals,MSU android test,clean,93,0.10894366484019624
+Celeb-DF test reals,MSU android test,clean,94,0.11049511962532721
+Celeb-DF test reals,MSU android test,clean,95,0.10887818749287614
+Celeb-DF test reals,MSU android test,clean,96,0.11074893072555225
+Celeb-DF test reals,MSU android test,clean,97,0.11468964176289731
+Celeb-DF test reals,MSU android test,clean,98,0.10859361593809913
+Celeb-DF test reals,MSU android test,clean,99,0.11108174082590727
+Celeb-DF test reals,MSU android test,A,0,0.1667450542539508
+Celeb-DF test reals,MSU android test,A,1,0.16981255196542877
+Celeb-DF test reals,MSU android test,A,2,0.16920478458074228
+Celeb-DF test reals,MSU android test,A,3,0.16953020533970609
+Celeb-DF test reals,MSU android test,A,4,0.1753193351342186
+Celeb-DF test reals,MSU android test,A,5,0.1683103662880021
+Celeb-DF test reals,MSU android test,A,6,0.1658507771773987
+Celeb-DF test reals,MSU android test,A,7,0.16835576341077552
+Celeb-DF test reals,MSU android test,A,8,0.16736272610165193
+Celeb-DF test reals,MSU android test,A,9,0.16341859220431632
+Celeb-DF test reals,MSU android test,A,10,0.17369990730764107
+Celeb-DF test reals,MSU android test,A,11,0.16633297910487865
+Celeb-DF test reals,MSU android test,A,12,0.1674464698210194
+Celeb-DF test reals,MSU android test,A,13,0.16902628532910535
+Celeb-DF test reals,MSU android test,A,14,0.1691530065235165
+Celeb-DF test reals,MSU android test,A,15,0.1625660885890241
+Celeb-DF test reals,MSU android test,A,16,0.1608718509693121
+Celeb-DF test reals,MSU android test,A,17,0.16904910382420812
+Celeb-DF test reals,MSU android test,A,18,0.16610653174510492
+Celeb-DF test reals,MSU android test,A,19,0.1661401304382326
+Celeb-DF test reals,MSU android test,A,20,0.16945097512397833
+Celeb-DF test reals,MSU android test,A,21,0.16180535285167563
+Celeb-DF test reals,MSU android test,A,22,0.17078975212649583
+Celeb-DF test reals,MSU android test,A,23,0.1719290518622265
+Celeb-DF test reals,MSU android test,A,24,0.15933703973371216
+Celeb-DF test reals,MSU android test,A,25,0.16277774179316307
+Celeb-DF test reals,MSU android test,A,26,0.16839737492670181
+Celeb-DF test reals,MSU android test,A,27,0.1650128447807333
+Celeb-DF test reals,MSU android test,A,28,0.168988520680597
+Celeb-DF test reals,MSU android test,A,29,0.1699449530374859
+Celeb-DF test reals,MSU android test,A,30,0.16723466828798106
+Celeb-DF test reals,MSU android test,A,31,0.1673191182794973
+Celeb-DF test reals,MSU android test,A,32,0.16432187003248
+Celeb-DF test reals,MSU android test,A,33,0.1682336308440302
+Celeb-DF test reals,MSU android test,A,34,0.16606004913791184
+Celeb-DF test reals,MSU android test,A,35,0.1704603630864039
+Celeb-DF test reals,MSU android test,A,36,0.16384117277074717
+Celeb-DF test reals,MSU android test,A,37,0.16403066473919514
+Celeb-DF test reals,MSU android test,A,38,0.1668653752390239
+Celeb-DF test reals,MSU android test,A,39,0.16669265318728232
+Celeb-DF test reals,MSU android test,A,40,0.16860149052799622
+Celeb-DF test reals,MSU android test,A,41,0.1661694213859044
+Celeb-DF test reals,MSU android test,A,42,0.1675926216549839
+Celeb-DF test reals,MSU android test,A,43,0.1656504202318554
+Celeb-DF test reals,MSU android test,A,44,0.16579558586071386
+Celeb-DF test reals,MSU android test,A,45,0.16871272649528768
+Celeb-DF test reals,MSU android test,A,46,0.16792381341838514
+Celeb-DF test reals,MSU android test,A,47,0.1658680916752675
+Celeb-DF test reals,MSU android test,A,48,0.16729984510599305
+Celeb-DF test reals,MSU android test,A,49,0.16487677083314933
+Celeb-DF test reals,MSU android test,A,50,0.16577017324724075
+Celeb-DF test reals,MSU android test,A,51,0.1697447267797707
+Celeb-DF test reals,MSU android test,A,52,0.1717431624350394
+Celeb-DF test reals,MSU android test,A,53,0.16632677898551318
+Celeb-DF test reals,MSU android test,A,54,0.1658052479588754
+Celeb-DF test reals,MSU android test,A,55,0.16758474778105503
+Celeb-DF test reals,MSU android test,A,56,0.16837323201125587
+Celeb-DF test reals,MSU android test,A,57,0.16720277001612427
+Celeb-DF test reals,MSU android test,A,58,0.16875957596920133
+Celeb-DF test reals,MSU android test,A,59,0.1688601385493711
+Celeb-DF test reals,MSU android test,A,60,0.16782376504676222
+Celeb-DF test reals,MSU android test,A,61,0.16476160965175923
+Celeb-DF test reals,MSU android test,A,62,0.16819439740913555
+Celeb-DF test reals,MSU android test,A,63,0.16481117611059437
+Celeb-DF test reals,MSU android test,A,64,0.16253236813956518
+Celeb-DF test reals,MSU android test,A,65,0.1685986948778364
+Celeb-DF test reals,MSU android test,A,66,0.16552387686575765
+Celeb-DF test reals,MSU android test,A,67,0.1671479969357077
+Celeb-DF test reals,MSU android test,A,68,0.16828592589941493
+Celeb-DF test reals,MSU android test,A,69,0.16685728004266975
+Celeb-DF test reals,MSU android test,A,70,0.1680051630598478
+Celeb-DF test reals,MSU android test,A,71,0.16831442385233775
+Celeb-DF test reals,MSU android test,A,72,0.17091866474063
+Celeb-DF test reals,MSU android test,A,73,0.16949410394307485
+Celeb-DF test reals,MSU android test,A,74,0.17012486498525803
+Celeb-DF test reals,MSU android test,A,75,0.1690913522156272
+Celeb-DF test reals,MSU android test,A,76,0.16465912595981136
+Celeb-DF test reals,MSU android test,A,77,0.16471033333958518
+Celeb-DF test reals,MSU android test,A,78,0.16762526492297036
+Celeb-DF test reals,MSU android test,A,79,0.16822412466270142
+Celeb-DF test reals,MSU android test,A,80,0.16608341100693913
+Celeb-DF test reals,MSU android test,A,81,0.17272571168760553
+Celeb-DF test reals,MSU android test,A,82,0.16932050101809315
+Celeb-DF test reals,MSU android test,A,83,0.16445465751652977
+Celeb-DF test reals,MSU android test,A,84,0.16394659386076604
+Celeb-DF test reals,MSU android test,A,85,0.1697823001552643
+Celeb-DF test reals,MSU android test,A,86,0.16067544155642732
+Celeb-DF test reals,MSU android test,A,87,0.166627908057158
+Celeb-DF test reals,MSU android test,A,88,0.1683659953848915
+Celeb-DF test reals,MSU android test,A,89,0.1674356234025276
+Celeb-DF test reals,MSU android test,A,90,0.16895519121647418
+Celeb-DF test reals,MSU android test,A,91,0.16981090899390194
+Celeb-DF test reals,MSU android test,A,92,0.16539864580272523
+Celeb-DF test reals,MSU android test,A,93,0.16443186860980852
+Celeb-DF test reals,MSU android test,A,94,0.1646204374203566
+Celeb-DF test reals,MSU android test,A,95,0.16678737872525318
+Celeb-DF test reals,MSU android test,A,96,0.16785756166169863
+Celeb-DF test reals,MSU android test,A,97,0.17263670759630978
+Celeb-DF test reals,MSU android test,A,98,0.16565258645450553
+Celeb-DF test reals,MSU android test,A,99,0.16753334776921447
+Celeb-DF test reals,MSU android test,B,0,0.15368135350025103
+Celeb-DF test reals,MSU android test,B,1,0.15723262918830017
+Celeb-DF test reals,MSU android test,B,2,0.15494893498595008
+Celeb-DF test reals,MSU android test,B,3,0.1581140952269271
+Celeb-DF test reals,MSU android test,B,4,0.1643818792731646
+Celeb-DF test reals,MSU android test,B,5,0.15498775207294369
+Celeb-DF test reals,MSU android test,B,6,0.15251342344859609
+Celeb-DF test reals,MSU android test,B,7,0.1539751989683169
+Celeb-DF test reals,MSU android test,B,8,0.15668650626966096
+Celeb-DF test reals,MSU android test,B,9,0.15387174775645862
+Celeb-DF test reals,MSU android test,B,10,0.1608684218537677
+Celeb-DF test reals,MSU android test,B,11,0.1532240835012888
+Celeb-DF test reals,MSU android test,B,12,0.15665965351489808
+Celeb-DF test reals,MSU android test,B,13,0.15502387333857381
+Celeb-DF test reals,MSU android test,B,14,0.156372497912189
+Celeb-DF test reals,MSU android test,B,15,0.15010176501272454
+Celeb-DF test reals,MSU android test,B,16,0.14879835255289287
+Celeb-DF test reals,MSU android test,B,17,0.15363161441053652
+Celeb-DF test reals,MSU android test,B,18,0.15392341853224867
+Celeb-DF test reals,MSU android test,B,19,0.15363979908662095
+Celeb-DF test reals,MSU android test,B,20,0.15621841135099945
+Celeb-DF test reals,MSU android test,B,21,0.1489080838111363
+Celeb-DF test reals,MSU android test,B,22,0.15523187143429018
+Celeb-DF test reals,MSU android test,B,23,0.15896258277507336
+Celeb-DF test reals,MSU android test,B,24,0.14825647403618847
+Celeb-DF test reals,MSU android test,B,25,0.14901928860584723
+Celeb-DF test reals,MSU android test,B,26,0.15470478807338006
+Celeb-DF test reals,MSU android test,B,27,0.15202580650000375
+Celeb-DF test reals,MSU android test,B,28,0.15507714133517503
+Celeb-DF test reals,MSU android test,B,29,0.1570056840452425
+Celeb-DF test reals,MSU android test,B,30,0.15443357052394946
+Celeb-DF test reals,MSU android test,B,31,0.15359300119226216
+Celeb-DF test reals,MSU android test,B,32,0.15091671084916358
+Celeb-DF test reals,MSU android test,B,33,0.15466832970003352
+Celeb-DF test reals,MSU android test,B,34,0.1547372532272857
+Celeb-DF test reals,MSU android test,B,35,0.15750770096629685
+Celeb-DF test reals,MSU android test,B,36,0.1530223688994088
+Celeb-DF test reals,MSU android test,B,37,0.15300658790011923
+Celeb-DF test reals,MSU android test,B,38,0.15630122122629597
+Celeb-DF test reals,MSU android test,B,39,0.15323986854074656
+Celeb-DF test reals,MSU android test,B,40,0.15564656845156222
+Celeb-DF test reals,MSU android test,B,41,0.1553219340906895
+Celeb-DF test reals,MSU android test,B,42,0.15549566447420027
+Celeb-DF test reals,MSU android test,B,43,0.15393860410565452
+Celeb-DF test reals,MSU android test,B,44,0.15224192676127224
+Celeb-DF test reals,MSU android test,B,45,0.1557689425217461
+Celeb-DF test reals,MSU android test,B,46,0.15396212874609505
+Celeb-DF test reals,MSU android test,B,47,0.15441644775700736
+Celeb-DF test reals,MSU android test,B,48,0.15472739648344147
+Celeb-DF test reals,MSU android test,B,49,0.15088117883673702
+Celeb-DF test reals,MSU android test,B,50,0.15281072432889253
+Celeb-DF test reals,MSU android test,B,51,0.15681614414918155
+Celeb-DF test reals,MSU android test,B,52,0.15892239360907157
+Celeb-DF test reals,MSU android test,B,53,0.15530526049776983
+Celeb-DF test reals,MSU android test,B,54,0.15288888476475426
+Celeb-DF test reals,MSU android test,B,55,0.1533903946916313
+Celeb-DF test reals,MSU android test,B,56,0.15364802304288316
+Celeb-DF test reals,MSU android test,B,57,0.15374856739789067
+Celeb-DF test reals,MSU android test,B,58,0.15949321960782958
+Celeb-DF test reals,MSU android test,B,59,0.1547338039249655
+Celeb-DF test reals,MSU android test,B,60,0.15462692926054
+Celeb-DF test reals,MSU android test,B,61,0.15227158227733506
+Celeb-DF test reals,MSU android test,B,62,0.15574659959679238
+Celeb-DF test reals,MSU android test,B,63,0.15119041272029543
+Celeb-DF test reals,MSU android test,B,64,0.14981301848341477
+Celeb-DF test reals,MSU android test,B,65,0.15323231467437326
+Celeb-DF test reals,MSU android test,B,66,0.15282480457491676
+Celeb-DF test reals,MSU android test,B,67,0.15576024374354303
+Celeb-DF test reals,MSU android test,B,68,0.15305761629265913
+Celeb-DF test reals,MSU android test,B,69,0.15239748249226537
+Celeb-DF test reals,MSU android test,B,70,0.15268643971574392
+Celeb-DF test reals,MSU android test,B,71,0.1550961852751569
+Celeb-DF test reals,MSU android test,B,72,0.157807278775405
+Celeb-DF test reals,MSU android test,B,73,0.1542807218505895
+Celeb-DF test reals,MSU android test,B,74,0.15639149048127843
+Celeb-DF test reals,MSU android test,B,75,0.15640386299128872
+Celeb-DF test reals,MSU android test,B,76,0.1522432338606361
+Celeb-DF test reals,MSU android test,B,77,0.14928185541775418
+Celeb-DF test reals,MSU android test,B,78,0.1547838508259396
+Celeb-DF test reals,MSU android test,B,79,0.15613702398338836
+Celeb-DF test reals,MSU android test,B,80,0.1531913389560966
+Celeb-DF test reals,MSU android test,B,81,0.15676880511683633
+Celeb-DF test reals,MSU android test,B,82,0.15673667966070326
+Celeb-DF test reals,MSU android test,B,83,0.15016995531234478
+Celeb-DF test reals,MSU android test,B,84,0.15069223049738323
+Celeb-DF test reals,MSU android test,B,85,0.15856737539340093
+Celeb-DF test reals,MSU android test,B,86,0.1515343672190097
+Celeb-DF test reals,MSU android test,B,87,0.15543634658243866
+Celeb-DF test reals,MSU android test,B,88,0.15436900581756952
+Celeb-DF test reals,MSU android test,B,89,0.15578484733462128
+Celeb-DF test reals,MSU android test,B,90,0.1580448131005765
+Celeb-DF test reals,MSU android test,B,91,0.15777462698893263
+Celeb-DF test reals,MSU android test,B,92,0.1549950048424069
+Celeb-DF test reals,MSU android test,B,93,0.1514763042744094
+Celeb-DF test reals,MSU android test,B,94,0.15278672843532481
+Celeb-DF test reals,MSU android test,B,95,0.1523798334725206
+Celeb-DF test reals,MSU android test,B,96,0.1560396367941883
+Celeb-DF test reals,MSU android test,B,97,0.1565451948917227
+Celeb-DF test reals,MSU android test,B,98,0.1541764245878614
+Celeb-DF test reals,MSU android test,B,99,0.15433530129179918
+Celeb-DF test reals,MSU android test,C,0,0.1514534390000235
+Celeb-DF test reals,MSU android test,C,1,0.1524879144999245
+Celeb-DF test reals,MSU android test,C,2,0.14849869611474853
+Celeb-DF test reals,MSU android test,C,3,0.14979140617205955
+Celeb-DF test reals,MSU android test,C,4,0.15421099543750527
+Celeb-DF test reals,MSU android test,C,5,0.15217315323402225
+Celeb-DF test reals,MSU android test,C,6,0.14965928235360515
+Celeb-DF test reals,MSU android test,C,7,0.14747378301038916
+Celeb-DF test reals,MSU android test,C,8,0.15127336497403876
+Celeb-DF test reals,MSU android test,C,9,0.14846452772786023
+Celeb-DF test reals,MSU android test,C,10,0.1559751700081291
+Celeb-DF test reals,MSU android test,C,11,0.15072337397571456
+Celeb-DF test reals,MSU android test,C,12,0.15267285340083125
+Celeb-DF test reals,MSU android test,C,13,0.15145112163605834
+Celeb-DF test reals,MSU android test,C,14,0.15188667181901971
+Celeb-DF test reals,MSU android test,C,15,0.14766211902414383
+Celeb-DF test reals,MSU android test,C,16,0.14725732138182224
+Celeb-DF test reals,MSU android test,C,17,0.15266645123615108
+Celeb-DF test reals,MSU android test,C,18,0.15105694570062544
+Celeb-DF test reals,MSU android test,C,19,0.14976344102481187
+Celeb-DF test reals,MSU android test,C,20,0.15085821432491775
+Celeb-DF test reals,MSU android test,C,21,0.1473162115554918
+Celeb-DF test reals,MSU android test,C,22,0.15376576051501756
+Celeb-DF test reals,MSU android test,C,23,0.1512236422823694
+Celeb-DF test reals,MSU android test,C,24,0.14576438412892578
+Celeb-DF test reals,MSU android test,C,25,0.14892413837808505
+Celeb-DF test reals,MSU android test,C,26,0.1521324721809303
+Celeb-DF test reals,MSU android test,C,27,0.15213713180757038
+Celeb-DF test reals,MSU android test,C,28,0.1555842169882573
+Celeb-DF test reals,MSU android test,C,29,0.15118354244730803
+Celeb-DF test reals,MSU android test,C,30,0.14978673250070162
+Celeb-DF test reals,MSU android test,C,31,0.15001882292739754
+Celeb-DF test reals,MSU android test,C,32,0.14730320139947617
+Celeb-DF test reals,MSU android test,C,33,0.14985896825600742
+Celeb-DF test reals,MSU android test,C,34,0.1517482905203127
+Celeb-DF test reals,MSU android test,C,35,0.14934447052385158
+Celeb-DF test reals,MSU android test,C,36,0.1505584328702927
+Celeb-DF test reals,MSU android test,C,37,0.14908669686985876
+Celeb-DF test reals,MSU android test,C,38,0.15255824186516387
+Celeb-DF test reals,MSU android test,C,39,0.1496177791687221
+Celeb-DF test reals,MSU android test,C,40,0.15270551176402947
+Celeb-DF test reals,MSU android test,C,41,0.14986000366074848
+Celeb-DF test reals,MSU android test,C,42,0.15263068928894574
+Celeb-DF test reals,MSU android test,C,43,0.15170229890206244
+Celeb-DF test reals,MSU android test,C,44,0.15146491307326615
+Celeb-DF test reals,MSU android test,C,45,0.15341561643474488
+Celeb-DF test reals,MSU android test,C,46,0.14976226380561508
+Celeb-DF test reals,MSU android test,C,47,0.14869800880162254
+Celeb-DF test reals,MSU android test,C,48,0.15078976676004974
+Celeb-DF test reals,MSU android test,C,49,0.14645840731064697
+Celeb-DF test reals,MSU android test,C,50,0.15176013942537914
+Celeb-DF test reals,MSU android test,C,51,0.1508147264714479
+Celeb-DF test reals,MSU android test,C,52,0.154927020417853
+Celeb-DF test reals,MSU android test,C,53,0.1511395590443656
+Celeb-DF test reals,MSU android test,C,54,0.15285424901213274
+Celeb-DF test reals,MSU android test,C,55,0.15168103470714422
+Celeb-DF test reals,MSU android test,C,56,0.15334377375663077
+Celeb-DF test reals,MSU android test,C,57,0.15013088648808415
+Celeb-DF test reals,MSU android test,C,58,0.15149781224964842
+Celeb-DF test reals,MSU android test,C,59,0.15396649797415085
+Celeb-DF test reals,MSU android test,C,60,0.1500107271965585
+Celeb-DF test reals,MSU android test,C,61,0.15108606407653102
+Celeb-DF test reals,MSU android test,C,62,0.15011849531708998
+Celeb-DF test reals,MSU android test,C,63,0.14565362652807456
+Celeb-DF test reals,MSU android test,C,64,0.14777133757775252
+Celeb-DF test reals,MSU android test,C,65,0.1533764455896467
+Celeb-DF test reals,MSU android test,C,66,0.15126541902281243
+Celeb-DF test reals,MSU android test,C,67,0.1536329381990611
+Celeb-DF test reals,MSU android test,C,68,0.15212275503831618
+Celeb-DF test reals,MSU android test,C,69,0.15431590453751598
+Celeb-DF test reals,MSU android test,C,70,0.15473855958260252
+Celeb-DF test reals,MSU android test,C,71,0.15338913164234613
+Celeb-DF test reals,MSU android test,C,72,0.15281115584564908
+Celeb-DF test reals,MSU android test,C,73,0.15141880893973525
+Celeb-DF test reals,MSU android test,C,74,0.1522033657778068
+Celeb-DF test reals,MSU android test,C,75,0.15018635432603267
+Celeb-DF test reals,MSU android test,C,76,0.14962127999536445
+Celeb-DF test reals,MSU android test,C,77,0.1494747126047682
+Celeb-DF test reals,MSU android test,C,78,0.1523730255725373
+Celeb-DF test reals,MSU android test,C,79,0.15158831400578565
+Celeb-DF test reals,MSU android test,C,80,0.14832899900380436
+Celeb-DF test reals,MSU android test,C,81,0.15321409328648938
+Celeb-DF test reals,MSU android test,C,82,0.15472505626685207
+Celeb-DF test reals,MSU android test,C,83,0.1457641746375038
+Celeb-DF test reals,MSU android test,C,84,0.14795056666202955
+Celeb-DF test reals,MSU android test,C,85,0.1518981164664739
+Celeb-DF test reals,MSU android test,C,86,0.14717107259108886
+Celeb-DF test reals,MSU android test,C,87,0.1530054795388689
+Celeb-DF test reals,MSU android test,C,88,0.15020723199045527
+Celeb-DF test reals,MSU android test,C,89,0.14872323581789404
+Celeb-DF test reals,MSU android test,C,90,0.15235033626240302
+Celeb-DF test reals,MSU android test,C,91,0.1500230162211884
+Celeb-DF test reals,MSU android test,C,92,0.14900897426662718
+Celeb-DF test reals,MSU android test,C,93,0.15140223039026557
+Celeb-DF test reals,MSU android test,C,94,0.14679647771200655
+Celeb-DF test reals,MSU android test,C,95,0.14759615543926774
+Celeb-DF test reals,MSU android test,C,96,0.15080936713739135
+Celeb-DF test reals,MSU android test,C,97,0.15318682409472828
+Celeb-DF test reals,MSU android test,C,98,0.15003057677736908
+Celeb-DF test reals,MSU android test,C,99,0.15236738857945298
+Celeb-DF test reals,OULU,clean,0,0.11568821181466493
+Celeb-DF test reals,OULU,clean,1,0.11516551326012658
+Celeb-DF test reals,OULU,clean,2,0.11262542608593629
+Celeb-DF test reals,OULU,clean,3,0.11154918338628939
+Celeb-DF test reals,OULU,clean,4,0.11139693194317868
+Celeb-DF test reals,OULU,clean,5,0.11722344712175214
+Celeb-DF test reals,OULU,clean,6,0.11211635256538877
+Celeb-DF test reals,OULU,clean,7,0.11474441876258457
+Celeb-DF test reals,OULU,clean,8,0.11627267987290724
+Celeb-DF test reals,OULU,clean,9,0.11311675911771246
+Celeb-DF test reals,OULU,clean,10,0.11506039923679667
+Celeb-DF test reals,OULU,clean,11,0.11436926476799059
+Celeb-DF test reals,OULU,clean,12,0.11511196660476841
+Celeb-DF test reals,OULU,clean,13,0.1147438577809452
+Celeb-DF test reals,OULU,clean,14,0.10937595040670667
+Celeb-DF test reals,OULU,clean,15,0.11120354733537852
+Celeb-DF test reals,OULU,clean,16,0.11562058749024118
+Celeb-DF test reals,OULU,clean,17,0.11196908396303007
+Celeb-DF test reals,OULU,clean,18,0.11409261641031643
+Celeb-DF test reals,OULU,clean,19,0.1142699817588646
+Celeb-DF test reals,OULU,clean,20,0.11372106545345417
+Celeb-DF test reals,OULU,clean,21,0.11431819021738132
+Celeb-DF test reals,OULU,clean,22,0.1080685720178618
+Celeb-DF test reals,OULU,clean,23,0.1184915695857871
+Celeb-DF test reals,OULU,clean,24,0.11097333630646267
+Celeb-DF test reals,OULU,clean,25,0.11565677754131087
+Celeb-DF test reals,OULU,clean,26,0.11480609397839281
+Celeb-DF test reals,OULU,clean,27,0.11108087953107271
+Celeb-DF test reals,OULU,clean,28,0.11304494433156442
+Celeb-DF test reals,OULU,clean,29,0.11495707420749035
+Celeb-DF test reals,OULU,clean,30,0.11393638718988397
+Celeb-DF test reals,OULU,clean,31,0.11389241619673385
+Celeb-DF test reals,OULU,clean,32,0.11413817887893307
+Celeb-DF test reals,OULU,clean,33,0.11603153148152767
+Celeb-DF test reals,OULU,clean,34,0.11473005724987839
+Celeb-DF test reals,OULU,clean,35,0.11546533790857216
+Celeb-DF test reals,OULU,clean,36,0.11461963486159199
+Celeb-DF test reals,OULU,clean,37,0.11364753052427856
+Celeb-DF test reals,OULU,clean,38,0.11465895488878086
+Celeb-DF test reals,OULU,clean,39,0.11145443366099528
+Celeb-DF test reals,OULU,clean,40,0.1140979527914241
+Celeb-DF test reals,OULU,clean,41,0.115115633740702
+Celeb-DF test reals,OULU,clean,42,0.11425694855164048
+Celeb-DF test reals,OULU,clean,43,0.10959899633664838
+Celeb-DF test reals,OULU,clean,44,0.11301429345342351
+Celeb-DF test reals,OULU,clean,45,0.11409871137310379
+Celeb-DF test reals,OULU,clean,46,0.11545491709131195
+Celeb-DF test reals,OULU,clean,47,0.11492819233914942
+Celeb-DF test reals,OULU,clean,48,0.11492838403095718
+Celeb-DF test reals,OULU,clean,49,0.11522540723347507
+Celeb-DF test reals,OULU,clean,50,0.1157817554846039
+Celeb-DF test reals,OULU,clean,51,0.11698688186017092
+Celeb-DF test reals,OULU,clean,52,0.1096926098966482
+Celeb-DF test reals,OULU,clean,53,0.11345698936429693
+Celeb-DF test reals,OULU,clean,54,0.1165531457188198
+Celeb-DF test reals,OULU,clean,55,0.11540005172503198
+Celeb-DF test reals,OULU,clean,56,0.11630847736971939
+Celeb-DF test reals,OULU,clean,57,0.11377437265928414
+Celeb-DF test reals,OULU,clean,58,0.11352094767115162
+Celeb-DF test reals,OULU,clean,59,0.11606191588682524
+Celeb-DF test reals,OULU,clean,60,0.11756085305706465
+Celeb-DF test reals,OULU,clean,61,0.11579884728666912
+Celeb-DF test reals,OULU,clean,62,0.11557141119225411
+Celeb-DF test reals,OULU,clean,63,0.11184397091886522
+Celeb-DF test reals,OULU,clean,64,0.11550186470294976
+Celeb-DF test reals,OULU,clean,65,0.11443251850629643
+Celeb-DF test reals,OULU,clean,66,0.11493217402929323
+Celeb-DF test reals,OULU,clean,67,0.11566001867586273
+Celeb-DF test reals,OULU,clean,68,0.11466492617818869
+Celeb-DF test reals,OULU,clean,69,0.11498987629937085
+Celeb-DF test reals,OULU,clean,70,0.11529984414133088
+Celeb-DF test reals,OULU,clean,71,0.11935750833080849
+Celeb-DF test reals,OULU,clean,72,0.11198797524299131
+Celeb-DF test reals,OULU,clean,73,0.11605433841123469
+Celeb-DF test reals,OULU,clean,74,0.11286260286693217
+Celeb-DF test reals,OULU,clean,75,0.11029219867865958
+Celeb-DF test reals,OULU,clean,76,0.1155729868269999
+Celeb-DF test reals,OULU,clean,77,0.11246024796216769
+Celeb-DF test reals,OULU,clean,78,0.11361845178258534
+Celeb-DF test reals,OULU,clean,79,0.11258995476701683
+Celeb-DF test reals,OULU,clean,80,0.11856377489340364
+Celeb-DF test reals,OULU,clean,81,0.11453173470539246
+Celeb-DF test reals,OULU,clean,82,0.11706296107605452
+Celeb-DF test reals,OULU,clean,83,0.11485846597280558
+Celeb-DF test reals,OULU,clean,84,0.11736680137095101
+Celeb-DF test reals,OULU,clean,85,0.11224033929582156
+Celeb-DF test reals,OULU,clean,86,0.11309640037168966
+Celeb-DF test reals,OULU,clean,87,0.11631944553963436
+Celeb-DF test reals,OULU,clean,88,0.10921441527379461
+Celeb-DF test reals,OULU,clean,89,0.11139873612263518
+Celeb-DF test reals,OULU,clean,90,0.1105103201654205
+Celeb-DF test reals,OULU,clean,91,0.11474111715819602
+Celeb-DF test reals,OULU,clean,92,0.11543550213387022
+Celeb-DF test reals,OULU,clean,93,0.11222853622502704
+Celeb-DF test reals,OULU,clean,94,0.10957254945518802
+Celeb-DF test reals,OULU,clean,95,0.11389913453514122
+Celeb-DF test reals,OULU,clean,96,0.10952005042674529
+Celeb-DF test reals,OULU,clean,97,0.11722106777488861
+Celeb-DF test reals,OULU,clean,98,0.11427980927679071
+Celeb-DF test reals,OULU,clean,99,0.11229387494899123
+Celeb-DF test reals,OULU,A,0,0.19108122949824624
+Celeb-DF test reals,OULU,A,1,0.18570077040139932
+Celeb-DF test reals,OULU,A,2,0.1861408723782172
+Celeb-DF test reals,OULU,A,3,0.18597395716982534
+Celeb-DF test reals,OULU,A,4,0.18725000330382402
+Celeb-DF test reals,OULU,A,5,0.19559143426516856
+Celeb-DF test reals,OULU,A,6,0.1869256160884225
+Celeb-DF test reals,OULU,A,7,0.19185993211843488
+Celeb-DF test reals,OULU,A,8,0.18963892234219548
+Celeb-DF test reals,OULU,A,9,0.18971035957292104
+Celeb-DF test reals,OULU,A,10,0.19000508868609245
+Celeb-DF test reals,OULU,A,11,0.18795644569725267
+Celeb-DF test reals,OULU,A,12,0.18585733369599122
+Celeb-DF test reals,OULU,A,13,0.18961352856428082
+Celeb-DF test reals,OULU,A,14,0.18817954479550592
+Celeb-DF test reals,OULU,A,15,0.18739300617837085
+Celeb-DF test reals,OULU,A,16,0.1888486576816515
+Celeb-DF test reals,OULU,A,17,0.18822746993944994
+Celeb-DF test reals,OULU,A,18,0.19027709218494016
+Celeb-DF test reals,OULU,A,19,0.18827934464667084
+Celeb-DF test reals,OULU,A,20,0.18985102547896693
+Celeb-DF test reals,OULU,A,21,0.18922414436775625
+Celeb-DF test reals,OULU,A,22,0.18204096948326232
+Celeb-DF test reals,OULU,A,23,0.19381554299601067
+Celeb-DF test reals,OULU,A,24,0.18540293927221718
+Celeb-DF test reals,OULU,A,25,0.18584738135164836
+Celeb-DF test reals,OULU,A,26,0.1873779906992712
+Celeb-DF test reals,OULU,A,27,0.19050659512374235
+Celeb-DF test reals,OULU,A,28,0.18776812281454802
+Celeb-DF test reals,OULU,A,29,0.19031916164748885
+Celeb-DF test reals,OULU,A,30,0.19229753191084464
+Celeb-DF test reals,OULU,A,31,0.1915894419932287
+Celeb-DF test reals,OULU,A,32,0.18854028056591288
+Celeb-DF test reals,OULU,A,33,0.19049609181612048
+Celeb-DF test reals,OULU,A,34,0.18986497066222974
+Celeb-DF test reals,OULU,A,35,0.1897103195509784
+Celeb-DF test reals,OULU,A,36,0.18992493114634046
+Celeb-DF test reals,OULU,A,37,0.19023071158433202
+Celeb-DF test reals,OULU,A,38,0.19076538229363305
+Celeb-DF test reals,OULU,A,39,0.18317723100726724
+Celeb-DF test reals,OULU,A,40,0.19339363021773215
+Celeb-DF test reals,OULU,A,41,0.1904537091132048
+Celeb-DF test reals,OULU,A,42,0.19053536515194258
+Celeb-DF test reals,OULU,A,43,0.18398235210838365
+Celeb-DF test reals,OULU,A,44,0.18955449148445247
+Celeb-DF test reals,OULU,A,45,0.18748433289366861
+Celeb-DF test reals,OULU,A,46,0.18739011909530712
+Celeb-DF test reals,OULU,A,47,0.19015180855085267
+Celeb-DF test reals,OULU,A,48,0.18845979753886422
+Celeb-DF test reals,OULU,A,49,0.18892265891083015
+Celeb-DF test reals,OULU,A,50,0.19278040085702264
+Celeb-DF test reals,OULU,A,51,0.19306800566414228
+Celeb-DF test reals,OULU,A,52,0.18163460829920552
+Celeb-DF test reals,OULU,A,53,0.18975483633873047
+Celeb-DF test reals,OULU,A,54,0.19381266464801827
+Celeb-DF test reals,OULU,A,55,0.1915777568414634
+Celeb-DF test reals,OULU,A,56,0.1917261067584337
+Celeb-DF test reals,OULU,A,57,0.18578316696544261
+Celeb-DF test reals,OULU,A,58,0.1888489601006027
+Celeb-DF test reals,OULU,A,59,0.19582467846422125
+Celeb-DF test reals,OULU,A,60,0.18872977596637597
+Celeb-DF test reals,OULU,A,61,0.18766179076035217
+Celeb-DF test reals,OULU,A,62,0.18950494553790476
+Celeb-DF test reals,OULU,A,63,0.18969435320780548
+Celeb-DF test reals,OULU,A,64,0.189348146204241
+Celeb-DF test reals,OULU,A,65,0.19002312584176506
+Celeb-DF test reals,OULU,A,66,0.1895747564849053
+Celeb-DF test reals,OULU,A,67,0.1932585970939562
+Celeb-DF test reals,OULU,A,68,0.18830048971295188
+Celeb-DF test reals,OULU,A,69,0.190684241985692
+Celeb-DF test reals,OULU,A,70,0.19199849814546655
+Celeb-DF test reals,OULU,A,71,0.19453520325425577
+Celeb-DF test reals,OULU,A,72,0.18926375449506194
+Celeb-DF test reals,OULU,A,73,0.18948410598090737
+Celeb-DF test reals,OULU,A,74,0.19072241399319534
+Celeb-DF test reals,OULU,A,75,0.19001450123329588
+Celeb-DF test reals,OULU,A,76,0.18963388932598146
+Celeb-DF test reals,OULU,A,77,0.18946637524360144
+Celeb-DF test reals,OULU,A,78,0.18947448252867805
+Celeb-DF test reals,OULU,A,79,0.18657246819608764
+Celeb-DF test reals,OULU,A,80,0.19641745727400606
+Celeb-DF test reals,OULU,A,81,0.1878172832181244
+Celeb-DF test reals,OULU,A,82,0.1920371163498933
+Celeb-DF test reals,OULU,A,83,0.1878570847161103
+Celeb-DF test reals,OULU,A,84,0.19089657877365518
+Celeb-DF test reals,OULU,A,85,0.19061985825938788
+Celeb-DF test reals,OULU,A,86,0.18707690563477142
+Celeb-DF test reals,OULU,A,87,0.19220545455951088
+Celeb-DF test reals,OULU,A,88,0.18312918169375036
+Celeb-DF test reals,OULU,A,89,0.1848528465979502
+Celeb-DF test reals,OULU,A,90,0.18358554913697667
+Celeb-DF test reals,OULU,A,91,0.19366966034160926
+Celeb-DF test reals,OULU,A,92,0.1899487116556311
+Celeb-DF test reals,OULU,A,93,0.187309934172061
+Celeb-DF test reals,OULU,A,94,0.18303401080910264
+Celeb-DF test reals,OULU,A,95,0.18766853071021528
+Celeb-DF test reals,OULU,A,96,0.18671534304693616
+Celeb-DF test reals,OULU,A,97,0.18891528986839257
+Celeb-DF test reals,OULU,A,98,0.18905529525123166
+Celeb-DF test reals,OULU,A,99,0.19024405235959474
+Celeb-DF test reals,OULU,B,0,0.17803743744440093
+Celeb-DF test reals,OULU,B,1,0.1757219378678827
+Celeb-DF test reals,OULU,B,2,0.17458559066390666
+Celeb-DF test reals,OULU,B,3,0.17814674055191482
+Celeb-DF test reals,OULU,B,4,0.17483843972936697
+Celeb-DF test reals,OULU,B,5,0.17924746785930612
+Celeb-DF test reals,OULU,B,6,0.17730526184473794
+Celeb-DF test reals,OULU,B,7,0.18013837337720062
+Celeb-DF test reals,OULU,B,8,0.18031120286656543
+Celeb-DF test reals,OULU,B,9,0.17519075409813256
+Celeb-DF test reals,OULU,B,10,0.17412486246454684
+Celeb-DF test reals,OULU,B,11,0.17692221460885493
+Celeb-DF test reals,OULU,B,12,0.17492674221971294
+Celeb-DF test reals,OULU,B,13,0.1774877259408063
+Celeb-DF test reals,OULU,B,14,0.17462388560755393
+Celeb-DF test reals,OULU,B,15,0.17367587372941484
+Celeb-DF test reals,OULU,B,16,0.17561761322896263
+Celeb-DF test reals,OULU,B,17,0.17389180229670576
+Celeb-DF test reals,OULU,B,18,0.17878114311663307
+Celeb-DF test reals,OULU,B,19,0.17474499146391365
+Celeb-DF test reals,OULU,B,20,0.17678998069554908
+Celeb-DF test reals,OULU,B,21,0.17456224618011396
+Celeb-DF test reals,OULU,B,22,0.17452406235361417
+Celeb-DF test reals,OULU,B,23,0.18001164269912362
+Celeb-DF test reals,OULU,B,24,0.17318106261588406
+Celeb-DF test reals,OULU,B,25,0.17538425342109853
+Celeb-DF test reals,OULU,B,26,0.17339147777103703
+Celeb-DF test reals,OULU,B,27,0.1740877631401223
+Celeb-DF test reals,OULU,B,28,0.17609169950117387
+Celeb-DF test reals,OULU,B,29,0.1770897875523132
+Celeb-DF test reals,OULU,B,30,0.17669364544665234
+Celeb-DF test reals,OULU,B,31,0.1797443270502681
+Celeb-DF test reals,OULU,B,32,0.17756582193752868
+Celeb-DF test reals,OULU,B,33,0.18155997972724647
+Celeb-DF test reals,OULU,B,34,0.17660281821126222
+Celeb-DF test reals,OULU,B,35,0.17780298353279456
+Celeb-DF test reals,OULU,B,36,0.17762773174639035
+Celeb-DF test reals,OULU,B,37,0.1778747284352038
+Celeb-DF test reals,OULU,B,38,0.18010719043456636
+Celeb-DF test reals,OULU,B,39,0.17378072818155355
+Celeb-DF test reals,OULU,B,40,0.18059202673808628
+Celeb-DF test reals,OULU,B,41,0.17642990567292394
+Celeb-DF test reals,OULU,B,42,0.1754822046599087
+Celeb-DF test reals,OULU,B,43,0.16926025789115906
+Celeb-DF test reals,OULU,B,44,0.17454529663577567
+Celeb-DF test reals,OULU,B,45,0.17384540104763557
+Celeb-DF test reals,OULU,B,46,0.17862988566929516
+Celeb-DF test reals,OULU,B,47,0.17693895058267994
+Celeb-DF test reals,OULU,B,48,0.173146920631297
+Celeb-DF test reals,OULU,B,49,0.17903456174681942
+Celeb-DF test reals,OULU,B,50,0.1757188792287505
+Celeb-DF test reals,OULU,B,51,0.17969622329136659
+Celeb-DF test reals,OULU,B,52,0.16762984464556485
+Celeb-DF test reals,OULU,B,53,0.1766848367955305
+Celeb-DF test reals,OULU,B,54,0.18555138866786347
+Celeb-DF test reals,OULU,B,55,0.1781212906142624
+Celeb-DF test reals,OULU,B,56,0.17895742917185986
+Celeb-DF test reals,OULU,B,57,0.17218498919013792
+Celeb-DF test reals,OULU,B,58,0.1770823469830689
+Celeb-DF test reals,OULU,B,59,0.1809326508597704
+Celeb-DF test reals,OULU,B,60,0.17369608394550884
+Celeb-DF test reals,OULU,B,61,0.17665867422264814
+Celeb-DF test reals,OULU,B,62,0.1767808972351026
+Celeb-DF test reals,OULU,B,63,0.17917348249231724
+Celeb-DF test reals,OULU,B,64,0.1766887970123081
+Celeb-DF test reals,OULU,B,65,0.1767714839606409
+Celeb-DF test reals,OULU,B,66,0.17365811544132903
+Celeb-DF test reals,OULU,B,67,0.17823064900964658
+Celeb-DF test reals,OULU,B,68,0.17700853929917937
+Celeb-DF test reals,OULU,B,69,0.17422812048826453
+Celeb-DF test reals,OULU,B,70,0.17755318368759587
+Celeb-DF test reals,OULU,B,71,0.17861258072670294
+Celeb-DF test reals,OULU,B,72,0.1773738035882726
+Celeb-DF test reals,OULU,B,73,0.17613896339349377
+Celeb-DF test reals,OULU,B,74,0.17805465174713575
+Celeb-DF test reals,OULU,B,75,0.18142210119963575
+Celeb-DF test reals,OULU,B,76,0.17682121823522312
+Celeb-DF test reals,OULU,B,77,0.1736520472608709
+Celeb-DF test reals,OULU,B,78,0.17591250108165912
+Celeb-DF test reals,OULU,B,79,0.17200033410923865
+Celeb-DF test reals,OULU,B,80,0.18256570465308286
+Celeb-DF test reals,OULU,B,81,0.17667507943676775
+Celeb-DF test reals,OULU,B,82,0.1765472505438339
+Celeb-DF test reals,OULU,B,83,0.1756058167657466
+Celeb-DF test reals,OULU,B,84,0.17867194939785103
+Celeb-DF test reals,OULU,B,85,0.17454669048701055
+Celeb-DF test reals,OULU,B,86,0.17281357545004372
+Celeb-DF test reals,OULU,B,87,0.1808722546878645
+Celeb-DF test reals,OULU,B,88,0.16870802968612608
+Celeb-DF test reals,OULU,B,89,0.17465610798259323
+Celeb-DF test reals,OULU,B,90,0.1699012498954353
+Celeb-DF test reals,OULU,B,91,0.18042578727383596
+Celeb-DF test reals,OULU,B,92,0.1738050859620368
+Celeb-DF test reals,OULU,B,93,0.1760727508140807
+Celeb-DF test reals,OULU,B,94,0.1742905455781516
+Celeb-DF test reals,OULU,B,95,0.1750351097184697
+Celeb-DF test reals,OULU,B,96,0.17298233304747512
+Celeb-DF test reals,OULU,B,97,0.1760666421954733
+Celeb-DF test reals,OULU,B,98,0.1784992557652485
+Celeb-DF test reals,OULU,B,99,0.17603808307796287
+Celeb-DF test reals,OULU,C,0,0.1772774503883845
+Celeb-DF test reals,OULU,C,1,0.17212673258376254
+Celeb-DF test reals,OULU,C,2,0.176800290421248
+Celeb-DF test reals,OULU,C,3,0.17566391941067927
+Celeb-DF test reals,OULU,C,4,0.17180174174115193
+Celeb-DF test reals,OULU,C,5,0.1756921406647618
+Celeb-DF test reals,OULU,C,6,0.1767482704685066
+Celeb-DF test reals,OULU,C,7,0.17573385775813888
+Celeb-DF test reals,OULU,C,8,0.1768774172415637
+Celeb-DF test reals,OULU,C,9,0.17288263820676342
+Celeb-DF test reals,OULU,C,10,0.1745742172172151
+Celeb-DF test reals,OULU,C,11,0.1752068142562604
+Celeb-DF test reals,OULU,C,12,0.17382063678696502
+Celeb-DF test reals,OULU,C,13,0.17654786159386404
+Celeb-DF test reals,OULU,C,14,0.17075279076239758
+Celeb-DF test reals,OULU,C,15,0.17609613930847612
+Celeb-DF test reals,OULU,C,16,0.17227289084061237
+Celeb-DF test reals,OULU,C,17,0.17412288791481378
+Celeb-DF test reals,OULU,C,18,0.17724588056652513
+Celeb-DF test reals,OULU,C,19,0.17285205568011275
+Celeb-DF test reals,OULU,C,20,0.17455949133636617
+Celeb-DF test reals,OULU,C,21,0.17705829850863886
+Celeb-DF test reals,OULU,C,22,0.1702054189897506
+Celeb-DF test reals,OULU,C,23,0.17582234483854897
+Celeb-DF test reals,OULU,C,24,0.17479407779923983
+Celeb-DF test reals,OULU,C,25,0.17542331037963121
+Celeb-DF test reals,OULU,C,26,0.17393569329000025
+Celeb-DF test reals,OULU,C,27,0.17404162800624157
+Celeb-DF test reals,OULU,C,28,0.17303254635534593
+Celeb-DF test reals,OULU,C,29,0.17444748364775364
+Celeb-DF test reals,OULU,C,30,0.17680938085346032
+Celeb-DF test reals,OULU,C,31,0.175429608527919
+Celeb-DF test reals,OULU,C,32,0.1741952067358148
+Celeb-DF test reals,OULU,C,33,0.17478285838803354
+Celeb-DF test reals,OULU,C,34,0.1726271479757071
+Celeb-DF test reals,OULU,C,35,0.17676805198805434
+Celeb-DF test reals,OULU,C,36,0.1754453375200593
+Celeb-DF test reals,OULU,C,37,0.17473654441567588
+Celeb-DF test reals,OULU,C,38,0.17415404484293306
+Celeb-DF test reals,OULU,C,39,0.17105508537362635
+Celeb-DF test reals,OULU,C,40,0.17462030686549523
+Celeb-DF test reals,OULU,C,41,0.17865050616198586
+Celeb-DF test reals,OULU,C,42,0.17643311829678554
+Celeb-DF test reals,OULU,C,43,0.17146845320600024
+Celeb-DF test reals,OULU,C,44,0.17416771452115265
+Celeb-DF test reals,OULU,C,45,0.17248671695714046
+Celeb-DF test reals,OULU,C,46,0.17514440151605148
+Celeb-DF test reals,OULU,C,47,0.17706307056937343
+Celeb-DF test reals,OULU,C,48,0.1731711519877246
+Celeb-DF test reals,OULU,C,49,0.17523125473205248
+Celeb-DF test reals,OULU,C,50,0.1764445526470353
+Celeb-DF test reals,OULU,C,51,0.1776741992841444
+Celeb-DF test reals,OULU,C,52,0.17104935191145776
+Celeb-DF test reals,OULU,C,53,0.17183579002838112
+Celeb-DF test reals,OULU,C,54,0.1766801751135838
+Celeb-DF test reals,OULU,C,55,0.1754053256107686
+Celeb-DF test reals,OULU,C,56,0.17508393800551936
+Celeb-DF test reals,OULU,C,57,0.17437600435843503
+Celeb-DF test reals,OULU,C,58,0.17612650019212817
+Celeb-DF test reals,OULU,C,59,0.1761452427568937
+Celeb-DF test reals,OULU,C,60,0.1806857703749043
+Celeb-DF test reals,OULU,C,61,0.1739369022336401
+Celeb-DF test reals,OULU,C,62,0.1769650940269618
+Celeb-DF test reals,OULU,C,63,0.17553089628699192
+Celeb-DF test reals,OULU,C,64,0.17593568390961645
+Celeb-DF test reals,OULU,C,65,0.17689115615341056
+Celeb-DF test reals,OULU,C,66,0.1764271470774461
+Celeb-DF test reals,OULU,C,67,0.17269852111100636
+Celeb-DF test reals,OULU,C,68,0.1749274351747414
+Celeb-DF test reals,OULU,C,69,0.174156560598278
+Celeb-DF test reals,OULU,C,70,0.1744281610294922
+Celeb-DF test reals,OULU,C,71,0.1766907993791631
+Celeb-DF test reals,OULU,C,72,0.17365251327214848
+Celeb-DF test reals,OULU,C,73,0.1772616228267614
+Celeb-DF test reals,OULU,C,74,0.17482131621714103
+Celeb-DF test reals,OULU,C,75,0.17134660818366854
+Celeb-DF test reals,OULU,C,76,0.1747203095083445
+Celeb-DF test reals,OULU,C,77,0.17294869378977795
+Celeb-DF test reals,OULU,C,78,0.17739914983892735
+Celeb-DF test reals,OULU,C,79,0.17605517359270273
+Celeb-DF test reals,OULU,C,80,0.17888686362027872
+Celeb-DF test reals,OULU,C,81,0.17296031516353727
+Celeb-DF test reals,OULU,C,82,0.1742232841125846
+Celeb-DF test reals,OULU,C,83,0.1760149007583376
+Celeb-DF test reals,OULU,C,84,0.17746980564544268
+Celeb-DF test reals,OULU,C,85,0.17287701351504703
+Celeb-DF test reals,OULU,C,86,0.17592898882081176
+Celeb-DF test reals,OULU,C,87,0.1769555019911695
+Celeb-DF test reals,OULU,C,88,0.1737176659027826
+Celeb-DF test reals,OULU,C,89,0.17378525099559816
+Celeb-DF test reals,OULU,C,90,0.1723744292532925
+Celeb-DF test reals,OULU,C,91,0.17623029091923526
+Celeb-DF test reals,OULU,C,92,0.17525737094418714
+Celeb-DF test reals,OULU,C,93,0.1736454991301275
+Celeb-DF test reals,OULU,C,94,0.17369572032307934
+Celeb-DF test reals,OULU,C,95,0.17242695939253894
+Celeb-DF test reals,OULU,C,96,0.17223756062184936
+Celeb-DF test reals,OULU,C,97,0.17411436294754523
+Celeb-DF test reals,OULU,C,98,0.17501247492015448
+Celeb-DF test reals,OULU,C,99,0.17332638670729272

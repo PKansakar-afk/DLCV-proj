@@ -1,0 +1,29 @@
+
+frozen threshold = 2.1172   (Celeb-DF = same random subset in every column)
+
+                                       clean      A      B      C
+FF++ test frame AUC (seen methods)     0.977  0.707  0.564  0.773
+FF++ test EER                          0.080  0.345  0.446  0.292
+FF++ test video AUC                    0.994  0.735  0.605  0.810
+FF++ test accuracy @ frozen threshold  0.923  0.550  0.523  0.681
+FF++ reals falsely flagged (FAR)       0.043  0.025  0.079  0.507
+FF++ fakes caught (recall)             0.888  0.126  0.125  0.870
+FaceShifter AUC (unseen method)        0.686  0.656  0.532  0.529
+Celeb-DF frame AUC                     0.783  0.599  0.510  0.707
+Celeb-DF EER                           0.288  0.425  0.497  0.343
+Celeb-DF video AUC                     0.789  0.597  0.525  0.706
+Celeb-DF FAR                           0.149  0.040  0.052  0.392
+FF++ real: mean logit                 -5.796 -4.037 -4.730  2.037
+FF++ fake: mean logit                  6.320 -1.766 -3.599  6.017
+
+=== Level 2: logits of REAL faces vs real phone frames (Wasserstein-1, lower = closer) ===
+                         W1 vs MSU android test  W1 vs OULU  mean real logit
+clean                                      6.76        2.11            -5.80
+A                                          8.52        3.87            -4.04
+B                                          7.82        3.18            -4.73
+C                                         14.59        9.94             2.04
+phone refs (mean logit)                     NaN         NaN           -10.23
+
+How to read: an arm is 'phone-like' if its W1 to the phone references is SMALLER than the clean arm's.
+
+saved runs\degraded_eval\report.txt and logits_degraded.csv

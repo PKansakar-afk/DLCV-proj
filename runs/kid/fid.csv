@@ -1,0 +1,18 @@
+real_set,phone_ref,arm,fid
+FF++ test reals,MSU android test,clean,139.29656488120656
+FF++ test reals,MSU android test,A,161.3189900483473
+FF++ test reals,MSU android test,B,160.10765883694432
+FF++ test reals,MSU android test,C,167.93766151124265
+FF++ test reals,OULU,clean,155.28987261345597
+FF++ test reals,OULU,A,190.92824828641983
+FF++ test reals,OULU,B,187.4194060498918
+FF++ test reals,OULU,C,199.38606073839514
+Celeb-DF test reals,MSU android test,clean,143.2180802462368
+Celeb-DF test reals,MSU android test,A,170.69903556075207
+Celeb-DF test reals,MSU android test,B,167.90687392988252
+Celeb-DF test reals,MSU android test,C,165.54834720602724
+Celeb-DF test reals,OULU,clean,151.51816163156508
+Celeb-DF test reals,OULU,A,196.13575417054972
+Celeb-DF test reals,OULU,B,192.72914862726253
+Celeb-DF test reals,OULU,C,190.90056918295494
+MSU android test,OULU,phone-vs-phone,141.16743309072933

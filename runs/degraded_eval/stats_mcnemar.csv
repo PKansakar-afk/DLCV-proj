@@ -1,0 +1,19 @@
+set,arm,n,clean_right_variant_wrong,clean_wrong_variant_right,p_value
+FF++ fakes (recall),A,1120,854,0,1.664997932743918e-257
+FF++ fakes (recall),B,1120,859,4,7.498501337608472e-250
+FF++ fakes (recall),C,1120,106,85,0.14766209721852724
+FF++ reals (not flagged),A,1120,23,43,0.01865726035402101
+FF++ reals (not flagged),B,1120,84,44,0.0005157836706414046
+FF++ reals (not flagged),C,1120,524,4,7.343207451094182e-150
+FF++ all (accuracy),A,2240,877,43,4.017488205026278e-203
+FF++ all (accuracy),B,2240,943,48,1.6525006407736824e-216
+FF++ all (accuracy),C,2240,630,89,3.080739927307764e-101
+Celeb-DF fakes (recall),A,2000,975,39,4.772391434166757e-235
+Celeb-DF fakes (recall),B,2000,992,41,1.1473077640199778e-237
+Celeb-DF fakes (recall),C,2000,148,463,1.0516990948686654e-38
+Celeb-DF reals (not flagged),A,2000,56,273,2.0607878474347203e-35
+Celeb-DF reals (not flagged),B,2000,83,276,2.43917746430297e-25
+Celeb-DF reals (not flagged),C,2000,574,87,7.115478771593501e-89
+Celeb-DF all (accuracy),A,4000,1031,312,5.55955669662921e-90
+Celeb-DF all (accuracy),B,4000,1075,317,1.4819841074664794e-96
+Celeb-DF all (accuracy),C,4000,722,550,1.5743889859916624e-06
